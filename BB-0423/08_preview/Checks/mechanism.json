@@ -1,0 +1,11 @@
+{
+  "frames": 240,
+  "min_wall_mm": 1.545,
+  "min_vertex_gap_mm": 1.38,
+  "closed_inset_mm": 0.3,
+  "intersections": 0,
+  "rebake_frame": 120,
+  "plinth_before_mm": -2.167596545049624,
+  "plinth_after_mm": -2.1750003358349117,
+  "bake_verified": true
+}

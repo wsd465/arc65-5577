@@ -1,0 +1,134 @@
+[
+  {
+    "shot": "SH010",
+    "camera_poses": 239,
+    "sweep_positions": 239,
+    "orbit_deg": [
+      0.0,
+      360.0
+    ],
+    "fold_deg": [
+      0.0,
+      0.0
+    ],
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_drift_mm": 0.03121621836983668,
+    "max_step_mm": 0.004200115706023966,
+    "materials": 13,
+    "missing_files": []
+  },
+  {
+    "shot": "SH020",
+    "camera_poses": 240,
+    "sweep_positions": 240,
+    "orbit_deg": [
+      0.0,
+      0.0
+    ],
+    "fold_deg": [
+      0.0,
+      0.0
+    ],
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_drift_mm": 0.03121621836983668,
+    "max_step_mm": 0.004200115706023966,
+    "materials": 13,
+    "missing_files": []
+  },
+  {
+    "shot": "SH030",
+    "camera_poses": 240,
+    "sweep_positions": 240,
+    "orbit_deg": [
+      0.0,
+      0.0
+    ],
+    "fold_deg": [
+      0.0,
+      0.0
+    ],
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_drift_mm": 0.03121621836983668,
+    "max_step_mm": 0.004200115706023966,
+    "materials": 13,
+    "missing_files": []
+  },
+  {
+    "shot": "SH040",
+    "camera_poses": 240,
+    "sweep_positions": 240,
+    "orbit_deg": [
+      0.0,
+      0.0
+    ],
+    "fold_deg": [
+      0.0,
+      90.0
+    ],
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_drift_mm": 0.03121621836983668,
+    "max_step_mm": 0.004200115706023966,
+    "materials": 13,
+    "missing_files": []
+  },
+  {
+    "shot": "SH050",
+    "camera_poses": 240,
+    "sweep_positions": 240,
+    "orbit_deg": [
+      0.0,
+      0.0
+    ],
+    "fold_deg": [
+      0.0,
+      90.0
+    ],
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_drift_mm": 0.03121621836983668,
+    "max_step_mm": 0.004200115706023966,
+    "materials": 13,
+    "missing_files": []
+  },
+  {
+    "shot": "SH060",
+    "camera_poses": 192,
+    "sweep_positions": 192,
+    "orbit_deg": [
+      0.0,
+      0.0
+    ],
+    "fold_deg": [
+      0.0,
+      0.0
+    ],
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "plinth_drift_mm": 0.03121621836983668,
+    "max_step_mm": 0.004200115706023966,
+    "materials": 13,
+    "missing_files": []
+  }
+]

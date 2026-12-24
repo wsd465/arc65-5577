@@ -1,0 +1,177 @@
+{
+  "comparison": "Every corresponding frame, mean absolute error of RGB 8-bit channels, area resampled to 160 x 90 pixels",
+  "audio": {
+    "pcm_bits": 16,
+    "channels": 2,
+    "hz": 48000,
+    "samples_per_channel": 2880000,
+    "peak": 26869,
+    "sum_matches": true
+  },
+  "shots": {
+    "SH010": {
+      "preview": {
+        "frames": 240,
+        "mean_mae": 2.12849,
+        "max_mae": 2.30451,
+        "worst_frame": 240
+      },
+      "pilot": {
+        "frames": 240,
+        "mean_mae": 2.10604,
+        "max_mae": 2.20229,
+        "worst_frame": 21
+      },
+      "master": {
+        "frames": 240,
+        "mean_mae": 2.16302,
+        "max_mae": 2.25773,
+        "worst_frame": 21
+      },
+      "overview": {
+        "frames": 240,
+        "mean_mae": 2.11385,
+        "max_mae": 2.24139,
+        "worst_frame": 181
+      }
+    },
+    "SH020": {
+      "preview": {
+        "frames": 240,
+        "mean_mae": 2.30528,
+        "max_mae": 2.52252,
+        "worst_frame": 89
+      },
+      "master": {
+        "frames": 240,
+        "mean_mae": 2.27657,
+        "max_mae": 2.49417,
+        "worst_frame": 29
+      },
+      "overview": {
+        "frames": 240,
+        "mean_mae": 2.28227,
+        "max_mae": 2.53042,
+        "worst_frame": 29
+      }
+    },
+    "SH030": {
+      "preview": {
+        "frames": 240,
+        "mean_mae": 2.26313,
+        "max_mae": 2.42454,
+        "worst_frame": 37
+      },
+      "master": {
+        "frames": 240,
+        "mean_mae": 2.19922,
+        "max_mae": 2.31338,
+        "worst_frame": 217
+      },
+      "overview": {
+        "frames": 240,
+        "mean_mae": 2.27984,
+        "max_mae": 2.50863,
+        "worst_frame": 221
+      }
+    },
+    "SH040": {
+      "preview": {
+        "frames": 240,
+        "mean_mae": 2.16071,
+        "max_mae": 2.33618,
+        "worst_frame": 141
+      },
+      "master": {
+        "frames": 240,
+        "mean_mae": 2.12734,
+        "max_mae": 2.20433,
+        "worst_frame": 217
+      },
+      "overview": {
+        "frames": 240,
+        "mean_mae": 2.10635,
+        "max_mae": 2.29722,
+        "worst_frame": 237
+      }
+    },
+    "SH050": {
+      "preview": {
+        "frames": 240,
+        "mean_mae": 2.12122,
+        "max_mae": 2.24708,
+        "worst_frame": 166
+      },
+      "master": {
+        "frames": 240,
+        "mean_mae": 2.13882,
+        "max_mae": 2.20947,
+        "worst_frame": 173
+      },
+      "overview": {
+        "frames": 240,
+        "mean_mae": 2.22923,
+        "max_mae": 2.52273,
+        "worst_frame": 29
+      }
+    },
+    "SH060": {
+      "preview": {
+        "frames": 240,
+        "mean_mae": 2.12137,
+        "max_mae": 2.24998,
+        "worst_frame": 97
+      },
+      "master": {
+        "frames": 240,
+        "mean_mae": 2.14251,
+        "max_mae": 2.2384,
+        "worst_frame": 237
+      },
+      "overview": {
+        "frames": 240,
+        "mean_mae": 2.10878,
+        "max_mae": 2.24317,
+        "worst_frame": 169
+      }
+    }
+  },
+  "channel_correlation": {
+    "Arc65_60s_1080p24.mp4": [
+      0.9999621,
+      0.9999253
+    ],
+    "Arc65_60s_review.mp4": [
+      0.9998321,
+      0.9997599
+    ],
+    "Arc65_SH010_10s.mp4": [
+      0.9999776,
+      0.9998648
+    ],
+    "SH010_review.mp4": [
+      0.9997169,
+      0.9999371
+    ],
+    "SH020_review.mp4": [
+      0.9998679,
+      0.9998155
+    ],
+    "SH030_review.mp4": [
+      0.999869,
+      0.9998383
+    ],
+    "SH040_review.mp4": [
+      0.9992094,
+      0.9994022
+    ],
+    "SH050_review.mp4": [
+      0.9997573,
+      0.9996058
+    ],
+    "SH060_review.mp4": [
+      0.9999241,
+      0.9998971
+    ]
+  }
+}

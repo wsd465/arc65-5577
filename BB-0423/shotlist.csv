@@ -1,0 +1,7 @@
+﻿shot,title,frame_start,frame_end,time_start,time_end,duration_seconds,project,render_dir,preview
+SH010,Orbit and shell,1,240,00:00,10:00,10,01_project/SH010.blend,04_render/SH010/,08_preview/SH010_review.mp4
+SH020,Porcelain shell,241,480,10:00,20:00,10,01_project/SH020.blend,04_render/SH020/,08_preview/SH020_review.mp4
+SH030,Dual USB-C detail,481,720,20:00,30:00,10,01_project/SH030.blend,04_render/SH030/,08_preview/SH030_review.mp4
+SH040,Retractable blades,721,960,30:00,40:00,10,01_project/SH040.blend,04_render/SH040/,08_preview/SH040_review.mp4
+SH050,Hinge and metal,961,1200,40:00,50:00,10,01_project/SH050.blend,04_render/SH050/,08_preview/SH050_review.mp4
+SH060,Signature return,1201,1440,50:00,60:00,10,01_project/SH060.blend,04_render/SH060/,08_preview/SH060_review.mp4
