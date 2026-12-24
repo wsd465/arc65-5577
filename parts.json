@@ -1,0 +1,2915 @@
+[
+  {
+    "name": "Arc65_Main.zip",
+    "bytes": 353357746,
+    "sha256": "f59de675696de1535e75bc4b2bfa8d0422849a13970775233a901006de89dc18",
+    "parts": [
+      {
+        "name": "Arc65_Main.zip.001",
+        "bytes": 16777216,
+        "sha256": "4fb892fc0d5c3b2ac52eda4789cdb1145b620e9438156145184acdca87b2811c"
+      },
+      {
+        "name": "Arc65_Main.zip.002",
+        "bytes": 16777216,
+        "sha256": "ead34f73dde517bec1639d58dff45427e291f90924c349292a3652c79d8ecdd4"
+      },
+      {
+        "name": "Arc65_Main.zip.003",
+        "bytes": 16777216,
+        "sha256": "dab035199eb949f514f252d7c2ed71f79a63e568fc8e752e07d9bdf562741e6b"
+      },
+      {
+        "name": "Arc65_Main.zip.004",
+        "bytes": 16777216,
+        "sha256": "55d3e8b288b7182f3134b2594f6659168ce25de6070ac00f819d13eca299b376"
+      },
+      {
+        "name": "Arc65_Main.zip.005",
+        "bytes": 16777216,
+        "sha256": "118e6683b70988e696205dcabe03474d3e8bee2bdc8079074bd5ffe2d6ef2af3"
+      },
+      {
+        "name": "Arc65_Main.zip.006",
+        "bytes": 16777216,
+        "sha256": "31207560663026828c34045be3c0dd0945747b69203b6dae315fc84d7b5ad2d7"
+      },
+      {
+        "name": "Arc65_Main.zip.007",
+        "bytes": 16777216,
+        "sha256": "256ea5b989bc032c10fd340355a148a5511e8f8139fcce9a5b762edf2857d047"
+      },
+      {
+        "name": "Arc65_Main.zip.008",
+        "bytes": 16777216,
+        "sha256": "e92ade8d3ca6239dec33feed3cdcf266a29c4988408b96e36d21a6c997951948"
+      },
+      {
+        "name": "Arc65_Main.zip.009",
+        "bytes": 16777216,
+        "sha256": "1e746d13fc1efecac7de31edfe421a066168509cbb2eba3df48650fde154d2dd"
+      },
+      {
+        "name": "Arc65_Main.zip.010",
+        "bytes": 16777216,
+        "sha256": "ea6f4f5f7f1b7e2a371ad0bbd6b7d1f3ad05800408b9e48f20f1bd0cdf1302be"
+      },
+      {
+        "name": "Arc65_Main.zip.011",
+        "bytes": 16777216,
+        "sha256": "991ac6b45ffceced8495caf48c33322f490b6795f10ac4448bbe1888745abd5a"
+      },
+      {
+        "name": "Arc65_Main.zip.012",
+        "bytes": 16777216,
+        "sha256": "94b2744792bf0bf5b54c351aa457f9d32b502fbda1dc27faae2595505cc3aca2"
+      },
+      {
+        "name": "Arc65_Main.zip.013",
+        "bytes": 16777216,
+        "sha256": "4a7cd242e68320b88aaea1709a44eef750c356ff577698f8f33c60ddd5d4970d"
+      },
+      {
+        "name": "Arc65_Main.zip.014",
+        "bytes": 16777216,
+        "sha256": "54eaeb32a0fc169e4f2fbe4e55b0d561a9bcf3ae9dae0cc978ce6e3620cba299"
+      },
+      {
+        "name": "Arc65_Main.zip.015",
+        "bytes": 16777216,
+        "sha256": "efdb79c59a34a91e1798ad94bb8e694db5c78f5b3738886c68bf0470cccb6afe"
+      },
+      {
+        "name": "Arc65_Main.zip.016",
+        "bytes": 16777216,
+        "sha256": "1634480e495dba6e2cad3858168092813f94a8c6a72e79fd556ce6451e3d41c1"
+      },
+      {
+        "name": "Arc65_Main.zip.017",
+        "bytes": 16777216,
+        "sha256": "4ac97c9936169c2594abc17d24b3ab0b00599aea3056d90aefdeb0954e3ce01e"
+      },
+      {
+        "name": "Arc65_Main.zip.018",
+        "bytes": 16777216,
+        "sha256": "6619a0faf100cc0095e2eb0491d4fa1ac3433bf915956a3ac65b85e6ccc5c102"
+      },
+      {
+        "name": "Arc65_Main.zip.019",
+        "bytes": 16777216,
+        "sha256": "d58cc542481c4dd243e302a3acad2f5e33251767b005457a1441bd456db83f89"
+      },
+      {
+        "name": "Arc65_Main.zip.020",
+        "bytes": 16777216,
+        "sha256": "c725a91f41b346f50fbe8fe3d79220a9a0f5dbd578d17b05eb8c75d4443284ca"
+      },
+      {
+        "name": "Arc65_Main.zip.021",
+        "bytes": 16777216,
+        "sha256": "654639aef2fcc65a945ffdbd10a2bf5a5add3bd5da94e8b2ede173eb876e0bfe"
+      },
+      {
+        "name": "Arc65_Main.zip.022",
+        "bytes": 1036210,
+        "sha256": "5cdd4ef6b21b407237f57a372d21a115898b06917c551c168d4fed394f3a98d3"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH010_0001-0080.zip",
+    "bytes": 509535781,
+    "sha256": "7e3079bcd84af032f1123d3636afe851ff5b7fe9f8b5262cacdeb7faa4629b77",
+    "parts": [
+      {
+        "name": "Arc65_SH010_0001-0080.zip.001",
+        "bytes": 16777216,
+        "sha256": "0d123e4f9258fbaca6a71942f78499393342e87851963262f33c8e9252a76597"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.002",
+        "bytes": 16777216,
+        "sha256": "9ffa611b8caefc51980056a40b0953151f0ec8af6a2703d1fbd34d87491a4c61"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.003",
+        "bytes": 16777216,
+        "sha256": "d0c66f16f78a3398c2459aaa23963094b38a14e7915c107a11a262d42b02b891"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.004",
+        "bytes": 16777216,
+        "sha256": "8da6ff0a4be77702f9d993759429b13b87f8024c56d32ca945625a40fb5bf9da"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.005",
+        "bytes": 16777216,
+        "sha256": "540a57889ba5d2e03c8f0b3713fe09e31c11c87805a3b24cb1ac61382f5a32cf"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.006",
+        "bytes": 16777216,
+        "sha256": "ce374fdd88c043d332da07cbb41989a1a2290915d9a7c8b29af552881ddd3ea9"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.007",
+        "bytes": 16777216,
+        "sha256": "107e70c5997ef0655b358b929c232fa551e40907876c741fcdf820c6d0630a96"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.008",
+        "bytes": 16777216,
+        "sha256": "9edeb3aed5d5746674af5a8f65b90ca43c5575073b02e703ac89768b86f832e2"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.009",
+        "bytes": 16777216,
+        "sha256": "5379f7e06464e38f571886e6dc1066b4ad599e9007a85dde69020dfcf690163f"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.010",
+        "bytes": 16777216,
+        "sha256": "b196713188f2c495168e5961e7e1d980d7a28d84ce841644fe2d34287b7a8dbf"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.011",
+        "bytes": 16777216,
+        "sha256": "9207836a69b482d8e219bd17228e2bde01aeabbb26d25fe9919f96e396d37ac5"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.012",
+        "bytes": 16777216,
+        "sha256": "4c40c3532820eae54c8b86b7e9019160a3ae0265ac523b7ef53fdc6fce88e837"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.013",
+        "bytes": 16777216,
+        "sha256": "14dfe7a46b0f645a0c978b716bfeda3b7db86bf21d53667119521e9d7a5066a4"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.014",
+        "bytes": 16777216,
+        "sha256": "d93c56a1fc6cf910047c937ccecf445dc812b788b5c4c8b3c033bb945b038b0c"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.015",
+        "bytes": 16777216,
+        "sha256": "bb9c45c985603ae2e4bdc770f7ec003a943ab9d7cb3e85abb4995b2d73d4f790"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.016",
+        "bytes": 16777216,
+        "sha256": "af0690a11dec282cd059d339973e79e002b946bd6d23d70d8d475f23e2a122d7"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.017",
+        "bytes": 16777216,
+        "sha256": "14ea5b5cf4c59dbe6061b1aff4f729a1000261a8fd38433b779d50bba8c1bf08"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.018",
+        "bytes": 16777216,
+        "sha256": "a5c6fd57173787f0539d89df2bed404a3c7bb5d650c45fc18edaf8742587f4c6"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.019",
+        "bytes": 16777216,
+        "sha256": "846ac6596ff98d6a372297d52b75040a690bfeb1281a9e775a53a1b5a7d2e6d9"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.020",
+        "bytes": 16777216,
+        "sha256": "17d51822db7e9ad0d4a816c4c9402018705fd9547ad006c419249b4765a79303"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.021",
+        "bytes": 16777216,
+        "sha256": "1fda44f078538592e28ad8dcf29675fa5eb465aa5577cf3e089db5aa87ac3b98"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.022",
+        "bytes": 16777216,
+        "sha256": "e18eaa2f2a3c2df505989fb2fb4b55639d99a842b4dcebb179308cd7ec328356"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.023",
+        "bytes": 16777216,
+        "sha256": "f9b167c88b71c1415d9641dbd75180e01ff1e0104d6a349a70dbd648f830bc8c"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.024",
+        "bytes": 16777216,
+        "sha256": "21c45f7bd9b343b06b2bd26cb7c887ff08649797082a0a0657ec0572b7b79af6"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.025",
+        "bytes": 16777216,
+        "sha256": "923614a0bb1ab493adc8d35b5f4faa3214796064cca53557718d0d560305041c"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.026",
+        "bytes": 16777216,
+        "sha256": "c120d7ad6b9e4cb38b0315e1fa51b94c1311f60da7cde6276ba57b2add898377"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.027",
+        "bytes": 16777216,
+        "sha256": "9acb6345ab814c5c9e0c4122ef3e998e4daff90f941ca8b09cea27e5520bbd5c"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.028",
+        "bytes": 16777216,
+        "sha256": "f90d7664c3fe5de11aad4f2f8d22a6bff52b5093566c2c65e93ea6dd1e98dd0e"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.029",
+        "bytes": 16777216,
+        "sha256": "f3eceab5f3375514565d76f4153b4346b49018882b3baf68a2390e817d0c4ead"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.030",
+        "bytes": 16777216,
+        "sha256": "cc9dbd14b11997d57a58d0f823c3334d1df0c7b865b2dfe7d72deb95bf72874d"
+      },
+      {
+        "name": "Arc65_SH010_0001-0080.zip.031",
+        "bytes": 6219301,
+        "sha256": "a1c3395eb9e8af719a535eb414a80d06dd795d076963c0a65d7fbba877cb2a70"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH010_0081-0160.zip",
+    "bytes": 490511892,
+    "sha256": "193ecc49cf37d46793dfc562b26b91a0426d117924c8a0658258c048cda60e61",
+    "parts": [
+      {
+        "name": "Arc65_SH010_0081-0160.zip.001",
+        "bytes": 16777216,
+        "sha256": "c8780f67d42c7aca6da76bd073739d50658d9b0b0229960dec5cd7b8256e772d"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.002",
+        "bytes": 16777216,
+        "sha256": "37396ab4da54dd97d34fb3e1db7a38e4a62d97fc0fbcde00e80837d3b142315d"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.003",
+        "bytes": 16777216,
+        "sha256": "e7b000a8e212f0469dc45ae2913e8e006633d461d54fc30df4d56c4c372012bf"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.004",
+        "bytes": 16777216,
+        "sha256": "e5dc029692bf32ee7c740a2e23a8b57a6bc51e9b08496d9eb0790f89409bbeba"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.005",
+        "bytes": 16777216,
+        "sha256": "abdaf8150e2937ca4b7466f2dc0e909ba3d447a642ffcc258a6e06cd6341bcba"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.006",
+        "bytes": 16777216,
+        "sha256": "83041d8a3e56a905cd65542c569fc6a113bbff15652e8a1e30b76d3d9fc43ccf"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.007",
+        "bytes": 16777216,
+        "sha256": "a98d957a33b012bcf84a153b60f577f26635a61e120e3e3736c3259094c18b1d"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.008",
+        "bytes": 16777216,
+        "sha256": "e1323e96126cf24d6efd9edea55ca153741084ab95a83cadd01575eedbb63e3f"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.009",
+        "bytes": 16777216,
+        "sha256": "da9da880b3f1c995faf851db525e49ab0324eadcbeb2dc3dea7af72e498ca673"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.010",
+        "bytes": 16777216,
+        "sha256": "35ee8be3a6f70f17c9fdd4aa390536bdf7e997640f22b44de679ba9ea0694bd2"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.011",
+        "bytes": 16777216,
+        "sha256": "96adc88440f7c5690610ca20bc15a17511ddda29b49e187abed826cbcb2db403"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.012",
+        "bytes": 16777216,
+        "sha256": "98aca6b05924a92f34dd56443b96427838cf2f5660c794d49f81e8c2e51a4c0f"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.013",
+        "bytes": 16777216,
+        "sha256": "8a7af96b5b1710e8ccf02430920081a34a2381b4a562725b31a5cdfc89881694"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.014",
+        "bytes": 16777216,
+        "sha256": "d2112638b947e0acc6b5aa713fd84b77a4660bc77e943a399a580db383880f02"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.015",
+        "bytes": 16777216,
+        "sha256": "a280a4a8dad306009086acddaa333e26c1b217a54b04fc57e9f508b5355fdd6e"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.016",
+        "bytes": 16777216,
+        "sha256": "aa7fc529d72193f502205994459a72a4669254263214633f3d09e63c657b01de"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.017",
+        "bytes": 16777216,
+        "sha256": "822ee50bcecb40fe84d08974c42199f6c850ce5f71b9f419f2fa800854ca87f8"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.018",
+        "bytes": 16777216,
+        "sha256": "1d925a2cff9b87df00c60df976c6996b97838192a2080d0a0d4e02db984be1fe"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.019",
+        "bytes": 16777216,
+        "sha256": "fdd8c0100f3e644498ea8580c689d561cb112f36f0c771717806879c31cfa844"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.020",
+        "bytes": 16777216,
+        "sha256": "438836fdff30fe6194d9da76f67f1e14799a55e318c15c0e13dde69f1e90fce3"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.021",
+        "bytes": 16777216,
+        "sha256": "f2792dfbc1f506b515704df8d5db34620a1a33cdcbe5ce99a263b3b039139135"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.022",
+        "bytes": 16777216,
+        "sha256": "aa4a2af9947657d1dae598c2d4caef3e81f4397a377d46ff7c44112fa961762e"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.023",
+        "bytes": 16777216,
+        "sha256": "5219920e3a1a761937ddd4f2a1eaad8dfe61bffb3a72acf70dfa2767514fe3d0"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.024",
+        "bytes": 16777216,
+        "sha256": "b1f7f56ab227e5fa26fd1a3144f08ac3fbcf73e553571e0eb30be7034688296f"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.025",
+        "bytes": 16777216,
+        "sha256": "1725e3e0957fae75c49cdbf1ccc253ddabf691b4fb8fa42fc396e963d5edd83b"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.026",
+        "bytes": 16777216,
+        "sha256": "f5977964d74d0ee2d63c6b6474587a08ca7e1aa4da584f6fe5f7f1c3509aeee5"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.027",
+        "bytes": 16777216,
+        "sha256": "2b8c8bb9db754951be62eee25505d9594c28215e150a871697201ce29ff4ecdb"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.028",
+        "bytes": 16777216,
+        "sha256": "5c8338b50708ed789aa790120fd43ce508524b3298f7473271064912dccb3cbe"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.029",
+        "bytes": 16777216,
+        "sha256": "565e1eeee8095f0982f5a8804867abbd026d3f2a0a8f6368409d10000c0c3cc8"
+      },
+      {
+        "name": "Arc65_SH010_0081-0160.zip.030",
+        "bytes": 3972628,
+        "sha256": "eef95212539d5a12de63d3f71fbdea2e8d5c42e3c0c620a69d96d3ba455f58e3"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH010_0161-0240.zip",
+    "bytes": 512137783,
+    "sha256": "d1496d77d8b6fe1625a6887d00fe631ff86cf59a403d1c97a91f544a28f0e8a8",
+    "parts": [
+      {
+        "name": "Arc65_SH010_0161-0240.zip.001",
+        "bytes": 16777216,
+        "sha256": "c792a26c0ad6a5711a8f456d183b3b26cce1de72c9e6489e56e04fb911b82cbc"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.002",
+        "bytes": 16777216,
+        "sha256": "f368b3bf01032c03d10e484aba56db35a59030427be2e433d64a54815b3b87b6"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.003",
+        "bytes": 16777216,
+        "sha256": "acc0f487d47e361286b207ea19ae6c0f46cc3c545d1d932a5403742f40e1ad41"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.004",
+        "bytes": 16777216,
+        "sha256": "22e817142c65f07f829583fc9359f25e09b565b42ab594377698741505823c5c"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.005",
+        "bytes": 16777216,
+        "sha256": "eac982d0c834129347b027be5075e9a48ac7bcf15009a7d5b4fee869e6722158"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.006",
+        "bytes": 16777216,
+        "sha256": "3d810432eaf48d98f468cc077a1de67dad11b31a8366708a849237b37646d024"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.007",
+        "bytes": 16777216,
+        "sha256": "0adc409be42d10c9a0ea69bcbd319e3bca5e687b9749884d9724484981ad3f98"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.008",
+        "bytes": 16777216,
+        "sha256": "e89f789854d77823f03458626c39b7d436f2ef080a9b664e8e8812e509d1c6ec"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.009",
+        "bytes": 16777216,
+        "sha256": "7c541a07aa29080484af1effc190244e65db709676ed6229c6603e18b814110f"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.010",
+        "bytes": 16777216,
+        "sha256": "98bb36043e40fddb1d532e45f22fdbd7d5bf7b32b9adc6d95282ddd85eb8a0e5"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.011",
+        "bytes": 16777216,
+        "sha256": "9c0173e197341ee22620f597f2899cc427bba75272681ad4d029997b1ca69a66"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.012",
+        "bytes": 16777216,
+        "sha256": "d6135fb9ec72df645d2f6b647a9d316db1128deffafd130d9fda56f5a71c47cf"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.013",
+        "bytes": 16777216,
+        "sha256": "d15aab832080c40d03063deb11fdb17002cbcd4551cdd68ec6b39c54a9046f68"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.014",
+        "bytes": 16777216,
+        "sha256": "0a143740e85c8ca17f5f8bf6b20ed1cba9d3d8617d79432dbec4affb266e10cd"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.015",
+        "bytes": 16777216,
+        "sha256": "300349d56011d17d637ff26ce95169d82aff505ed85b4621e3c756ab8272816d"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.016",
+        "bytes": 16777216,
+        "sha256": "55f0e03cb4f0d4f79fb8aa27704e23268a26e2e9a1da08e87924fabca8b627ec"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.017",
+        "bytes": 16777216,
+        "sha256": "fd5fbc444a3c8cdcd2bb9907e3315d7a3aca416f9d30071349306c4e3fbc640c"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.018",
+        "bytes": 16777216,
+        "sha256": "7d495207382d3157cdf938c9a11eb957ac6cb8f6fa5c7ad83a1480799b622d1b"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.019",
+        "bytes": 16777216,
+        "sha256": "57b005c60ec529c4d2227f19dfd996c824e12591ecaba2a9deefe59db8e9e300"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.020",
+        "bytes": 16777216,
+        "sha256": "3dbb1d7a1f10e59260452fe65459becf6570ef49fb45b277ab4bb94c88987987"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.021",
+        "bytes": 16777216,
+        "sha256": "d806467790faa3ee1fe78d5063ebd657b7549f60e04116f1b442188d151c6964"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.022",
+        "bytes": 16777216,
+        "sha256": "2ffd7d64096086e05978bf148c0d3976bf468f090257365553999a4228e414f7"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.023",
+        "bytes": 16777216,
+        "sha256": "ac3e9613bf4996cfe4af653c69186f313e12da87acbb054723262367031f9d8c"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.024",
+        "bytes": 16777216,
+        "sha256": "7e516b3acb56c1e7a641c24ee7569ed836cec984c4319241301b6a9b1293a556"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.025",
+        "bytes": 16777216,
+        "sha256": "ed060a15a52baa5d6b013d9e98bf32b80414ddffb789f750f7be44a71ee8c33b"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.026",
+        "bytes": 16777216,
+        "sha256": "5a9d1eac77c83d595326bfa5d854d15019746033f332a602a9a95ff39f75418f"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.027",
+        "bytes": 16777216,
+        "sha256": "329c0322bd4c9bc48d0176bc3b19b04f6dfea986c405ca306a188b94e79b345a"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.028",
+        "bytes": 16777216,
+        "sha256": "dfd85e2ef142eba76b954cf57b0e95e50b397dbef90a23de1b8df750b02c4066"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.029",
+        "bytes": 16777216,
+        "sha256": "547c8890c451acecb8000c106df93d1303209a1fbaaae49a16a2c830f2119e81"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.030",
+        "bytes": 16777216,
+        "sha256": "b37cfe05cfd588e112688ab009ec655aba5bb7004231fffe320ac82a30adbfad"
+      },
+      {
+        "name": "Arc65_SH010_0161-0240.zip.031",
+        "bytes": 8821303,
+        "sha256": "51e65800f4490a74e5ff129a692e0e6d0f046bf1cda05d301ac019e51c3f902e"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH020_0001-0080.zip",
+    "bytes": 517449753,
+    "sha256": "b2742dd19c8a0f6ba4017519be84e3b60d61a65d667895291d8c64c339f9f26d",
+    "parts": [
+      {
+        "name": "Arc65_SH020_0001-0080.zip.001",
+        "bytes": 16777216,
+        "sha256": "9c5bcf9c05353424d137f3a0f3b707f2e44899c7fa8906a51e8d895adaa9c2c3"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.002",
+        "bytes": 16777216,
+        "sha256": "b952a270140a67cfc923e982e268feb584483733337b7ea7a36106198645ce69"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.003",
+        "bytes": 16777216,
+        "sha256": "219365f5de0b6ae90f2e10f1b34d25dcb957b0a17ef4e4554909ea3ac03ee4ec"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.004",
+        "bytes": 16777216,
+        "sha256": "07029bf9b4a85c3b618a392e6f089130d16a87ae2fc7b174e84e5ce669c43fe9"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.005",
+        "bytes": 16777216,
+        "sha256": "212db7a9de5b09e5f33fa4e39bc344db9af52415897b956632413a97130316dc"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.006",
+        "bytes": 16777216,
+        "sha256": "95a8ba0a6826515d925286daeb0290f167d77e18cf282c4f58cd033cf7de6917"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.007",
+        "bytes": 16777216,
+        "sha256": "d019dbe5553b50258f3ffd0dd2a1e63498f091109366703de0f3af8c6f1db7a2"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.008",
+        "bytes": 16777216,
+        "sha256": "b5ee8d3e86679908af0e3077924ed24b367924c204665f6d0484879048d062ad"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.009",
+        "bytes": 16777216,
+        "sha256": "ac744c837cc64fdd6fd80f5c54c0a08a22cac66fce38a3a7763d1590e6e14cd0"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.010",
+        "bytes": 16777216,
+        "sha256": "cc3f946837e6834c2cdd466003a6c504a2d4840f39c2f5910c692746ed9a7ed6"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.011",
+        "bytes": 16777216,
+        "sha256": "2877cf1ca780f659d511067382d051317313b7d1ba3ff822dd31ebc42b92fabc"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.012",
+        "bytes": 16777216,
+        "sha256": "9bb5852f571d493f43c304977d8a88fcfbac2d2aec7745c779e3c36b31237626"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.013",
+        "bytes": 16777216,
+        "sha256": "d2ea1be1146fd1f00be996efc68c386b93692a4f5df2e6051b9f496c7889b145"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.014",
+        "bytes": 16777216,
+        "sha256": "a83dd42b289a8a8d6e6e8bffb21196e6f1ccd66eb501310b40356cd060899fd5"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.015",
+        "bytes": 16777216,
+        "sha256": "7cdef6ff78b914afed5ef174125e80bf112c61f6e09cc5a6b3dec0adf1b659d6"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.016",
+        "bytes": 16777216,
+        "sha256": "889c5567f7cbd6fbb4cfe15417cad1a7760a91bfdf3a561aa1903416744d9cd8"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.017",
+        "bytes": 16777216,
+        "sha256": "1f92524af6ea8f309c5c7c46a7abac41b4ac8af48aaa1fd31202eaaa1e11ffec"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.018",
+        "bytes": 16777216,
+        "sha256": "cb5efacb22dfa72a0983df4ae235c9c180d655f0eca7a9628a2abce63a8a8aae"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.019",
+        "bytes": 16777216,
+        "sha256": "7afd8c3445d192a8e60f659f047b0a6097e7306a3feb6af9d51b8a331d4dda0c"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.020",
+        "bytes": 16777216,
+        "sha256": "643f467fd26387212a454fb54eb613c15c805444b6995265a9d8097b4eb84060"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.021",
+        "bytes": 16777216,
+        "sha256": "5119c686d3623d6f2cf3bc097025e2e3aa0d7af0142889c4e6dcb56014d3bf03"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.022",
+        "bytes": 16777216,
+        "sha256": "06e3632946f76accf5d196b8a21088c04fcd011d85c28778ef110a96f344a361"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.023",
+        "bytes": 16777216,
+        "sha256": "0ae6c12fdeae0fe8f770598c4c707c22f706a910810a0af2ac8b1e1470335e7e"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.024",
+        "bytes": 16777216,
+        "sha256": "b5e81ea30ad1eaf9f27114086c8760cdd401840889dbd6ad34ecf21d1125f186"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.025",
+        "bytes": 16777216,
+        "sha256": "3c161844ee012962f624766a129c281490a6547d4672b630e8f9b86015b20cce"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.026",
+        "bytes": 16777216,
+        "sha256": "e9a717ef5246cbf2a1c4a04d214c954a3ab09307141a2af074e74c29bd735735"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.027",
+        "bytes": 16777216,
+        "sha256": "a06facf39da73b2e831a5dc99a40d4560989941ee428eff0076c840817323887"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.028",
+        "bytes": 16777216,
+        "sha256": "a4685655ceeaf98c9409e23e0e9ba4abab361ce7111b63fcb437c1cd07e81407"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.029",
+        "bytes": 16777216,
+        "sha256": "19614dc337e2de8d3b1600c71dd5ae84de6da88e3ccd7112e0bc3d4150fde8cd"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.030",
+        "bytes": 16777216,
+        "sha256": "176f84dc2117ac554909659de8c2fd819fc7408a0c653980412e4cb1c856a7e3"
+      },
+      {
+        "name": "Arc65_SH020_0001-0080.zip.031",
+        "bytes": 14133273,
+        "sha256": "c4b3b1a8dc2b875c4d7017aeb97f2e368bb7030f4bcb3f1a2d1ee4e69dffecb0"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH020_0081-0160.zip",
+    "bytes": 486450354,
+    "sha256": "53f26e94eda611c2595d790dda07c1ffdf487085ae2c475667ff61c493b6e7a0",
+    "parts": [
+      {
+        "name": "Arc65_SH020_0081-0160.zip.001",
+        "bytes": 16777216,
+        "sha256": "54df36586a68abd5ebdb466201604dbd7536a6aed7142ef59689c9bd121a49e0"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.002",
+        "bytes": 16777216,
+        "sha256": "37b1b996b5b6e103e977f6ab0c2b933c5c7978affce5d6662a507b6d4a5c9dbb"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.003",
+        "bytes": 16777216,
+        "sha256": "2282cf71c1dce83e7497c8351b8aa2c948952e502a668ab5878d61d79beb588e"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.004",
+        "bytes": 16777216,
+        "sha256": "9b75b578824038d6daa14051e8160be6fdfd41dc3377d904e4f189768d1d5cc4"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.005",
+        "bytes": 16777216,
+        "sha256": "43ef7d09740505321eda4c3f053ad2e6015e3d44ad37d876fa8b1c2992c7db06"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.006",
+        "bytes": 16777216,
+        "sha256": "38bb63f6fbcc8899a3867834c07f0a6d3529631fbfc6cce515033b67bb3110ee"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.007",
+        "bytes": 16777216,
+        "sha256": "e397a4d4faf170253aeef923eedf79e687acec2c22352cab49dc4947ecd9e1b1"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.008",
+        "bytes": 16777216,
+        "sha256": "ff84c4fcd3dd46b34bf946de23f18228a7e85686f5c3fc0a9df59ce3788067d6"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.009",
+        "bytes": 16777216,
+        "sha256": "764c46135affd44dab441f6ae25ed2f578fec586280d30c9747872bc50458708"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.010",
+        "bytes": 16777216,
+        "sha256": "36c0449620f31eaa629438ca0712c8c00c959227cff72aef7253aaa23b3cffad"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.011",
+        "bytes": 16777216,
+        "sha256": "7c5e4d8cfcac99adff530a02df66714a8862562fce24343ad56e4489f349980c"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.012",
+        "bytes": 16777216,
+        "sha256": "7713538b35f5bf3cddc3a7f1b3cec7627a56481a58584447e396f5bad4e7140c"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.013",
+        "bytes": 16777216,
+        "sha256": "4140780d06bc81bb64d9b6697b5c926c11c0120e563f3b253743eece1570fa78"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.014",
+        "bytes": 16777216,
+        "sha256": "5fb79c27ca094a891b887091ed39eb113306958cb77fc7087ad452dc20fe2411"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.015",
+        "bytes": 16777216,
+        "sha256": "21c157ed8104fd85d0e3b591029b49719cfc4bb3d0dc36a60aee720174f8ac54"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.016",
+        "bytes": 16777216,
+        "sha256": "167b9b848328c3e24e2e604679ae413cb616e02b8c1bbaf39096c6c4dbcd9198"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.017",
+        "bytes": 16777216,
+        "sha256": "cfd9ea374641afca24e97f5eaa5d3265399d8ada881a5d60eb127b660fd92a19"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.018",
+        "bytes": 16777216,
+        "sha256": "b86f4dbabb8637aa449cfa1d6f36d15301f8e25188697e780bd83184fce35fdf"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.019",
+        "bytes": 16777216,
+        "sha256": "172aff9fb03c1b2e3e29f1a96c09209b77bc76ec76e45a5a5a0602b4ea744ad0"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.020",
+        "bytes": 16777216,
+        "sha256": "0ae1332689395e247ac87b02a52b36c69c6b2f9a07c95121fcb8c689671f9828"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.021",
+        "bytes": 16777216,
+        "sha256": "9e6c56901255272b96172c3318310573cf5609aa05617b6698ee071275eff013"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.022",
+        "bytes": 16777216,
+        "sha256": "8f003547aebaf1ae12af46a2f924c359ccb638ac05fed95788093bf95d19526a"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.023",
+        "bytes": 16777216,
+        "sha256": "8e9464507c88f687c2a442e2448d6de824bacbead246efcae55a4ca4d68f2d80"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.024",
+        "bytes": 16777216,
+        "sha256": "295b058453e108365d395ea95a749dc2bb218fc46ab97a5ddf3dc410ad2feb2a"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.025",
+        "bytes": 16777216,
+        "sha256": "3f63e23c69b401d7ff9293148ff32a27a5e79ca18dbab742d36e627163c1ddee"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.026",
+        "bytes": 16777216,
+        "sha256": "4dc0d8c1f52bb820eda70c3b221a7b72252726e40c8bdc3bdf497b7ba7526d17"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.027",
+        "bytes": 16777216,
+        "sha256": "fe57262205c8084aa70b635c0b0bbfa93ce293536cbc4351bc697618cd3b945e"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.028",
+        "bytes": 16777216,
+        "sha256": "ba8941c0ef0588e0c5968b373a5bf81dbff4751debedf40a8817d4fe528999d0"
+      },
+      {
+        "name": "Arc65_SH020_0081-0160.zip.029",
+        "bytes": 16688306,
+        "sha256": "2bf4e0f0906255fe759da64f64042715e43871886847736ee708f2752aceaef7"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH020_0161-0240.zip",
+    "bytes": 411079652,
+    "sha256": "78906cf6a8c66c5d7c14571dff18870e897b54d09a5a9606b0c08b9272fdcc3a",
+    "parts": [
+      {
+        "name": "Arc65_SH020_0161-0240.zip.001",
+        "bytes": 16777216,
+        "sha256": "8c67eed41cb82429b16ff238d66d4b46c8b88df7af843e3f43e7b5835c94a971"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.002",
+        "bytes": 16777216,
+        "sha256": "a3edd0517005a1dbee743bfde8005d7c9e5c0abcf0144fd5807def78408f2a9f"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.003",
+        "bytes": 16777216,
+        "sha256": "2cd48e6b157c718da219e1d9d62fd44dfe900d8d520cef66e40f33189255fc6e"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.004",
+        "bytes": 16777216,
+        "sha256": "8bcd10e237c28e3643e76f129fcbc8e97b0db1d2066831e8b9bd9c9c31869e29"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.005",
+        "bytes": 16777216,
+        "sha256": "6bdd19b873ac23803877d4d65b7bf29e58d740eef05c396fb7f3ba7f650de0e7"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.006",
+        "bytes": 16777216,
+        "sha256": "903c9f05e06e31052c0cfafc6f547c06c5c166578308027546611dcffd333542"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.007",
+        "bytes": 16777216,
+        "sha256": "e9e128055ad509294f3a6303e607550f134d1d6fc8072f2fe06ddcb332895ed2"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.008",
+        "bytes": 16777216,
+        "sha256": "4bf74de79853c3733dd68d507d79447e4a50fdad1ec8edd0241846212ec0fa4c"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.009",
+        "bytes": 16777216,
+        "sha256": "80cd3a451f07e7670271129d419715d71a221d38fc5b7661065d08b8bd38dcd0"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.010",
+        "bytes": 16777216,
+        "sha256": "758e26a7b33c9cdc3f17b372b32bc71fd315153d83947141cf02e7654f1bb304"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.011",
+        "bytes": 16777216,
+        "sha256": "a37685432df153b45c00531623d2328e23aa201a23ecd01dabed998dead0ac34"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.012",
+        "bytes": 16777216,
+        "sha256": "7ed7cb02eef3e7b10b3c5335d5efb5d057f5ee30f24b4e6b01f54af2fc02171b"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.013",
+        "bytes": 16777216,
+        "sha256": "a96428d60cee4c3f5fee3329b77005b0cc407fc3270a26cf02a4200332188552"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.014",
+        "bytes": 16777216,
+        "sha256": "c18f090b18cc1e25d12fb4939ef7a6a0e2e42e36f3febb41ac6882e3699e20c3"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.015",
+        "bytes": 16777216,
+        "sha256": "6d00c601e7421277e1863667cba29a364d4df5d819cd525bdd82a50c81dde945"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.016",
+        "bytes": 16777216,
+        "sha256": "0b6b96e445109ebdbf4e677697d334a815f52bd9f20a45b4fc896995b3d8ca2f"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.017",
+        "bytes": 16777216,
+        "sha256": "6ff66691f12fe4706fc55d787b944af3e2ddd5b9c7c1c942212363dd9a25df5f"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.018",
+        "bytes": 16777216,
+        "sha256": "bfce8429a4e2a36bbf991ca49aaaadb4e106f4160852922fb172f2b2d159529e"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.019",
+        "bytes": 16777216,
+        "sha256": "99c04c6f252ee7baa466ae09f36fb2d94cecbfa6f86833a0bed975f1278d6251"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.020",
+        "bytes": 16777216,
+        "sha256": "ab89b0bdc1f7f3432672b09431bbf90a2e35eec91e2b16a7b4778dc4a1d05e3f"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.021",
+        "bytes": 16777216,
+        "sha256": "71c280eb4e1e4178782cee70fcc4ca9e1bdb40d790ed6223fd0c4b8683a80bc9"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.022",
+        "bytes": 16777216,
+        "sha256": "b72b7948ecf3b5529edd2ebe51f16c7facd7355102443d171e3a7d13a0faa223"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.023",
+        "bytes": 16777216,
+        "sha256": "015ab928226bcfafa6edd25a11630989a2916b965497621c3bfcd288b7fc6246"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.024",
+        "bytes": 16777216,
+        "sha256": "e442aa7735df50469d15f2ba2f84ec2137b22dbded63cc104fd6d75ff94ff613"
+      },
+      {
+        "name": "Arc65_SH020_0161-0240.zip.025",
+        "bytes": 8426468,
+        "sha256": "1cadcdb1cd168bfe707ef88b50c5cc9e23ff28762fd7c2491ed342bbe707e472"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH030_0001-0080.zip",
+    "bytes": 481004980,
+    "sha256": "ff3131821eb36685ce6a17d1feb7b8fea19ae1ef7a78c281f10985bc79aca77c",
+    "parts": [
+      {
+        "name": "Arc65_SH030_0001-0080.zip.001",
+        "bytes": 16777216,
+        "sha256": "d58caee037b62dbb13641b169128c6c78e2c2fb50749a9b8700e29ad6a00f6fb"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.002",
+        "bytes": 16777216,
+        "sha256": "dfb1709f1abe6055cf67ff37bcd78015fd4021164e54d88b326f210139c6c3a8"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.003",
+        "bytes": 16777216,
+        "sha256": "6713a3efff2ed26054795f84fc46bd1ad998e7b1c8b33ecefef0f16e9a15c03f"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.004",
+        "bytes": 16777216,
+        "sha256": "1bbe09b13c2737198fc4307537cee33ab32db40e35a0b1fab536c3a5342de0af"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.005",
+        "bytes": 16777216,
+        "sha256": "dbc13bf7b1acfc74e23cd9bd2e9745a785e865b4224421c52d75420ce249dc24"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.006",
+        "bytes": 16777216,
+        "sha256": "01f6deb6e2d529306d79fde4616f8c95d1f38f3240dc3cd8e08b43e970aacf7e"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.007",
+        "bytes": 16777216,
+        "sha256": "8edf38c32013306493ee5c2e06e0646e7b819caaa8122a42c4cda5fcfdc5e444"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.008",
+        "bytes": 16777216,
+        "sha256": "30d26be7357677dc75fe88fdc1bdd6d3f0e9a8ece72aa5403159edd136675eab"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.009",
+        "bytes": 16777216,
+        "sha256": "41c2f981d825aad1ee75cbd784b9521ea0e4fdecbcf0d2d9bef4b56fb57feaf9"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.010",
+        "bytes": 16777216,
+        "sha256": "855232058dec244d99e7f87b466f55ff188c6e002474ecf20eaefb2464c1dfff"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.011",
+        "bytes": 16777216,
+        "sha256": "291ba5adfd629d5c206203fb9a28d92205b445986440c56335bb675f4daa006a"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.012",
+        "bytes": 16777216,
+        "sha256": "4558f46572f9ec321005a2b9c880ba49d1b55512a9af8ebfaa1a5b92c9c98081"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.013",
+        "bytes": 16777216,
+        "sha256": "c302264e0c7e775a3e9523cf7c31049dd4d5d72becf073cce73c0cd8277684f5"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.014",
+        "bytes": 16777216,
+        "sha256": "7e483e6e93ccb8d728fa22e357e7737d8e5313f8cb4a4f019af46913b181a3c5"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.015",
+        "bytes": 16777216,
+        "sha256": "70fbcaf9440a58310419ea25b1bd80631ba4eadee0588e33f7c393a6940540c2"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.016",
+        "bytes": 16777216,
+        "sha256": "605a807511d14763c47e8720d7f72f55aa455f3e48dc6a2011ee1bf4888da33c"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.017",
+        "bytes": 16777216,
+        "sha256": "8df3dfeb4691656825d25882ab0f6cf90ac26b92f5ceb52dda6f1df00b35f98f"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.018",
+        "bytes": 16777216,
+        "sha256": "882e2168a4936a6556661fda00a1febbc3170e71f4d66641c7e66fdaba5f255a"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.019",
+        "bytes": 16777216,
+        "sha256": "dabad2124befbf9763c9ebe52f0873ca8ad3e58220435905f48f032c6af3db90"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.020",
+        "bytes": 16777216,
+        "sha256": "529b52b207e2aa70b39ecb05b03b7da292928d854ff4c5b1cf344d80ce7c87b7"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.021",
+        "bytes": 16777216,
+        "sha256": "9100bf802551cf288693bca349fecc777746e714239e0015183b6d806ffd89ed"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.022",
+        "bytes": 16777216,
+        "sha256": "ecf7355e9547a14537c28475c46c56c22c726954687a2dfc4d3e810d91d01fd2"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.023",
+        "bytes": 16777216,
+        "sha256": "1f0b4aae0d8b1f6daf5afe06a8f829bb8053c870e0b2b1d71da7694d7f66a45f"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.024",
+        "bytes": 16777216,
+        "sha256": "1f4c31dd1179d6a97a65b6aa6f877281ee542796be37afcc59d6e9f9b7d02f69"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.025",
+        "bytes": 16777216,
+        "sha256": "25f66d9a3454680b38c398cab372b19401e80947159f587ef5c5753b20b3518d"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.026",
+        "bytes": 16777216,
+        "sha256": "cf215861f7679994996eea8b460bc9edfbfd1d18cd4aa289b82926ddcd9dd91e"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.027",
+        "bytes": 16777216,
+        "sha256": "a0e7f2be967bafb4b14f1a845089bc8784a1d6922d37696a85f81280f59a9fb1"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.028",
+        "bytes": 16777216,
+        "sha256": "debca717a48980b930d8be83ba8d99c1151efebe4d6478ce845edcb4ea327ae1"
+      },
+      {
+        "name": "Arc65_SH030_0001-0080.zip.029",
+        "bytes": 11242932,
+        "sha256": "9989e790343e3e9b5a0392a8236b4300691454c06c96a8fe9940d217628d16b1"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH030_0081-0160.zip",
+    "bytes": 511862496,
+    "sha256": "f6c2d641822cb99eb755a7dce21c7928ab62627d0234fb129aff9891c6a30c4d",
+    "parts": [
+      {
+        "name": "Arc65_SH030_0081-0160.zip.001",
+        "bytes": 16777216,
+        "sha256": "7c12bc8e6614f29f5900a3257f58d07eea5f192d38842f5d47eb48c7ca011f80"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.002",
+        "bytes": 16777216,
+        "sha256": "d31005e0ac05c08468d83dfed8fe37e5725026330e6bebf8c030bd4a132c3b7e"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.003",
+        "bytes": 16777216,
+        "sha256": "45c292301e2850530a0a5c4685a40c910e7a70dc5c8477a485cb832120b78427"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.004",
+        "bytes": 16777216,
+        "sha256": "6a04e27eb86923201a2311a6f9a660172988865163fa4231857824f785c82b16"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.005",
+        "bytes": 16777216,
+        "sha256": "d8b1bb4e319723e9bf124a1e94760f4ada484393c8af55ee3a7f0fb30fdc33a6"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.006",
+        "bytes": 16777216,
+        "sha256": "9091a4fb54a9aa6406a8e97adc5eba9b0d753d90193bbe512f97d093d9d31aa0"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.007",
+        "bytes": 16777216,
+        "sha256": "a3baf39b3973da04ee6c2814886143c77d5a32fb4a5421028e17ba2404d0abbc"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.008",
+        "bytes": 16777216,
+        "sha256": "f63b91d8f4147f841c089f0875824d8e321ef203f598a9a44aa8ed10d60b44a0"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.009",
+        "bytes": 16777216,
+        "sha256": "b8a7c99622dc689ef551d12262243106cc89425e7964d84eba42f6b182e38838"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.010",
+        "bytes": 16777216,
+        "sha256": "b05634eec39974090d9dbdc98aa3f5f436e068a5550e03549d277fe5bde28402"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.011",
+        "bytes": 16777216,
+        "sha256": "58ba975dc2552a9344e517161fbd0f4d93b7c972eaaf52525d3088c76f949fc6"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.012",
+        "bytes": 16777216,
+        "sha256": "ec33bde11bd0f79197bee30f567b4be2d1ea2e7a1088338358c047ae54c490a2"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.013",
+        "bytes": 16777216,
+        "sha256": "a0471eb28227fa06e63dc40ee29448e512c5def8e96fa9467d18db580caaca86"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.014",
+        "bytes": 16777216,
+        "sha256": "1e853a5e5a7a27b74c1977c6735e686e9bd456f5ebf798b61149ae19f7479c44"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.015",
+        "bytes": 16777216,
+        "sha256": "343595d3aac9a55e7fe2ac880ab0b8d738aca4e8c5628940a9ab640e9debee26"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.016",
+        "bytes": 16777216,
+        "sha256": "c30b1ffd10383cb8ac36eb6b3f84847669810993b4caac3d440c84ab170b0ff1"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.017",
+        "bytes": 16777216,
+        "sha256": "6764ee09e44728588b3c4fb03d381e494add14b3a7a6ee4e8c00f533cc6f925d"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.018",
+        "bytes": 16777216,
+        "sha256": "4b7abe767914b3832c4664bc11d23674feacd10d5747b323cb90cf131a482ec2"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.019",
+        "bytes": 16777216,
+        "sha256": "dd6d36ec974b09a4bccb7c34e93568f51972872d3bb7f38745a0d9468cce5fa2"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.020",
+        "bytes": 16777216,
+        "sha256": "68a7917a7c0d036d62723800a4444870df5a0e6936260280d00536c5384cc977"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.021",
+        "bytes": 16777216,
+        "sha256": "dd75c881ea52e6a17a96d1b08abbd432e0f40fa0755a71918db7e4cb186e892a"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.022",
+        "bytes": 16777216,
+        "sha256": "83ab607dc4f111efacc417ba5dbe8408e14f720f4c18ad5860785f90a89ced44"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.023",
+        "bytes": 16777216,
+        "sha256": "aea72bd6860be4e0505aab880892d890352e52162d8541a83fe6279449d2d41d"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.024",
+        "bytes": 16777216,
+        "sha256": "9b7b06d09867ccdff7816f2c19bf23119e48e99dfba61e5b9582d6a5f1d90078"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.025",
+        "bytes": 16777216,
+        "sha256": "df1f9405c36f23e314e27e58ed792ef0a41bb31e9ad72f1ce18bb5fa8a7aa2d3"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.026",
+        "bytes": 16777216,
+        "sha256": "28ec0882507c1385d06193610a7cad9a97d5525ed5b589c66612c29a0165d66e"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.027",
+        "bytes": 16777216,
+        "sha256": "0b1dbcbed45d22bddbff10a3d830367ee4d1fd22a7767beef7577ce2916e2ab4"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.028",
+        "bytes": 16777216,
+        "sha256": "4928107e58596bdf9e2d1a310926b6d87973f3e64ea2f4cac561ec99d562e5d9"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.029",
+        "bytes": 16777216,
+        "sha256": "6e519e3f7e5c5fa277c499944d50a77593316c2f8283f7cef9aafd737ce203cb"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.030",
+        "bytes": 16777216,
+        "sha256": "e9e932d0b39a37eb039b440897d8e5c2ac71c61fbd4c8879a74e5b8778a6b35c"
+      },
+      {
+        "name": "Arc65_SH030_0081-0160.zip.031",
+        "bytes": 8546016,
+        "sha256": "beba452f1ee01a62175e736bc859757ee833fdd222a23fd98544b911ed72e0a8"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH030_0161-0240.zip",
+    "bytes": 442581186,
+    "sha256": "7e767666a92c5a0bbe21161ef7d9d22edd9ae8493c27579c70c12b715df38578",
+    "parts": [
+      {
+        "name": "Arc65_SH030_0161-0240.zip.001",
+        "bytes": 16777216,
+        "sha256": "c015cff90a357753713993cfe9b39b8daa3af323e08f3ac010f987b53c955b14"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.002",
+        "bytes": 16777216,
+        "sha256": "8ac4e69e5d476aa2c85e08758194896410e1471a5082af05b1092df68afe951e"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.003",
+        "bytes": 16777216,
+        "sha256": "27af2ce17338e45c7e149d0ace85c8f8a571d147d6eb5ca847fe5aa06acefecb"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.004",
+        "bytes": 16777216,
+        "sha256": "7746c3e9d25fb3c5ebff255cfdd5b20f3480a4ee00a252ed14a199e5e33f2391"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.005",
+        "bytes": 16777216,
+        "sha256": "8bda51a17efd09264222ada0823b3061bc48158605905b422d0459c7b0e397a2"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.006",
+        "bytes": 16777216,
+        "sha256": "f81b933952756947af15855c29c05df3b14f1cc0d3690965384478e2b35cf802"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.007",
+        "bytes": 16777216,
+        "sha256": "fd44b2ab7c996ebec1b5d2d6f70d942b10a1301a025c368f21f3e14358140b89"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.008",
+        "bytes": 16777216,
+        "sha256": "10ccf636ab3c3c860c520c9e64708caff3e36b4dac21be66d5c25a11559710f0"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.009",
+        "bytes": 16777216,
+        "sha256": "e71e34b29721aca2b9191eb86fe3f6b2f2b1ca82c5cfd429498e37890124131c"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.010",
+        "bytes": 16777216,
+        "sha256": "93358686d943d9ec4d2fd1d7ff5e18acf05389a0f15b95f1c76be1bf295a5386"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.011",
+        "bytes": 16777216,
+        "sha256": "ab2b076a5899cfbc53bfa0bdd8795ed22490e08999632c4a91fbd256ef3d51ca"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.012",
+        "bytes": 16777216,
+        "sha256": "0a2d714177c1e82bddf052602edd0b245128250d35028c80da08a9f6ca1fcd3f"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.013",
+        "bytes": 16777216,
+        "sha256": "73e3dfa8339939fa0a7e556e87e617d0a7f238297fe5eed68f2c490b34962019"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.014",
+        "bytes": 16777216,
+        "sha256": "f210e327781f60e5c0f0e7033ccfdf7867b45547dfbbac2d1919705c8fb06c7e"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.015",
+        "bytes": 16777216,
+        "sha256": "f9626eb2ca3060d2bfc1d93752a31adb6bc279402a578a36983989ac1cc91628"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.016",
+        "bytes": 16777216,
+        "sha256": "44529344a9ccfb2400b28323dcc90d4c424bd991804d1186789fb86930e126f2"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.017",
+        "bytes": 16777216,
+        "sha256": "51a77af9b4b1e2a426ebbec9bb0d4d6ccbb961df458c2eaf65d8474e9da8cb23"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.018",
+        "bytes": 16777216,
+        "sha256": "9a8e10244004455b0b34042616e953d1abd79adc1ad0e6cc7dfedcf55dd50607"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.019",
+        "bytes": 16777216,
+        "sha256": "fee6a81c291abb39c92308e85b085da2237eda93a664795f519bc185d599787b"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.020",
+        "bytes": 16777216,
+        "sha256": "b2c2cf041ad02e72947324aad1352a13d2b0818dd9838fcf289eb50a0d980903"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.021",
+        "bytes": 16777216,
+        "sha256": "b8d1857009efb15f95e2af7b42b2f0237cc7642ab779ae52b95f84ca6799bac4"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.022",
+        "bytes": 16777216,
+        "sha256": "7381429ab0b881cf75fc9542784c8fcb74e8aea522ceb290f1b2fb6be18e51ff"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.023",
+        "bytes": 16777216,
+        "sha256": "94f6080b44954390e77bc4dad76339dd0dfd928c1faf7d7728538111e4cc65c7"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.024",
+        "bytes": 16777216,
+        "sha256": "c37e77aec09f5015462418b559608f4e4f375107298fddf1f0f152f2d2d7529d"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.025",
+        "bytes": 16777216,
+        "sha256": "7a294611da202688b952f0771833097a432b6a2adf51b44dd806eb35fe9210d9"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.026",
+        "bytes": 16777216,
+        "sha256": "7c15630f27b986179001eace7ee1943479906323a02ad3e5a9c5d1709e154e4f"
+      },
+      {
+        "name": "Arc65_SH030_0161-0240.zip.027",
+        "bytes": 6373570,
+        "sha256": "75bdfb04d5dc660d1c26faaa51215d3b36404dbd2e8a9feb49927cd6af3b4f00"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH040_0001-0080.zip",
+    "bytes": 526582212,
+    "sha256": "4c0380a750efdca0bf71d875650660e36de5cd99123ba38cb8adabbe11e1be2d",
+    "parts": [
+      {
+        "name": "Arc65_SH040_0001-0080.zip.001",
+        "bytes": 16777216,
+        "sha256": "f3efa743d858e5986a1217cbe8f20c31741c980d46ceb37e4ebca18106a2476f"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.002",
+        "bytes": 16777216,
+        "sha256": "a9a1b0cc178cdab210db3f99c67a6cf63af7f3fbb16464c6c0c866777033bc3e"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.003",
+        "bytes": 16777216,
+        "sha256": "f2bf1f534dff6dd3ef0114bf97ebf734f1edb9a02dab0ebbd37d59dced793175"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.004",
+        "bytes": 16777216,
+        "sha256": "3593eff5495416d08a10529f3111d887f73788667515fcbcea1330d3ab90cb42"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.005",
+        "bytes": 16777216,
+        "sha256": "ecba7dd8d5aa9948f9f397268d4a836b9f3c7df0bedec4d678853dcdf7bb352c"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.006",
+        "bytes": 16777216,
+        "sha256": "9a09488e30f338c88fd9f60d97882b97be3156c42d3de58bef8414a8896722fa"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.007",
+        "bytes": 16777216,
+        "sha256": "0167a88db59444b11e8a1dee1ea07e52292ab7fd6654242cc5fc25c60286aada"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.008",
+        "bytes": 16777216,
+        "sha256": "28a65b6507c16fd9ecc96318e4ca65fc7aec274fd182d2a483f919e7b2242489"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.009",
+        "bytes": 16777216,
+        "sha256": "d83292f71bdebee22a5eb3f40160c68a362253897148a08c98d76eff3e16589b"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.010",
+        "bytes": 16777216,
+        "sha256": "c330ddc6aa63ad6da796da61e2c9320d8bc6042a79324a2b06c9cccc72d3bb1d"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.011",
+        "bytes": 16777216,
+        "sha256": "d3935642020625e6af2bf6f24ccd09e6d3f36b7cbc052a8b85c886e6c384a2da"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.012",
+        "bytes": 16777216,
+        "sha256": "f079d9147dcc07701b34e5bfcefe31eb1298c99c33f476937b2afb882214176f"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.013",
+        "bytes": 16777216,
+        "sha256": "a9878ef76b922a9a8caea3bcbffcd1668980b7184ee9250ef53b1b701586a5ee"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.014",
+        "bytes": 16777216,
+        "sha256": "dc259fb301407e793f69c96afc45a7101cd8340239a2a93968049d5beaabc8bc"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.015",
+        "bytes": 16777216,
+        "sha256": "b1c0519f80af8237032be38c7a926efbb92053ed593f837c0ddb35a3cb56966c"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.016",
+        "bytes": 16777216,
+        "sha256": "40b541c7d242e4a6212a0f1da1a927524f85115ad0a8daf4dced6fcb2d8ff2c3"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.017",
+        "bytes": 16777216,
+        "sha256": "0f9851aeceae0527b5564a2b0da0440d76b06965c84a5b6ca0018f8b71284b7d"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.018",
+        "bytes": 16777216,
+        "sha256": "d766cca3bb32a42e9ac2bc492d7c19a04440d22b9be9f87adc8be591dff63e63"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.019",
+        "bytes": 16777216,
+        "sha256": "da8a9ec4be047480714be3f74c74959036bffad221f09ec45721d073fb888992"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.020",
+        "bytes": 16777216,
+        "sha256": "b9a3f5b243bff9e51a7691f5735c65da9d026dfdbd5a1fbad1fd2fa65ee004a4"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.021",
+        "bytes": 16777216,
+        "sha256": "5bb0963c3137014520bfa6933d98453b89474a95e0e3bbc05f158230bab5b0a7"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.022",
+        "bytes": 16777216,
+        "sha256": "1195cba6c86501b775b7e62aa9f574072e699caa2bdda0fe1c54e4e9727fb629"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.023",
+        "bytes": 16777216,
+        "sha256": "2903723bded68e431145dbe0fe9a97a56325401bd714bcfedbb3d5f304c39652"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.024",
+        "bytes": 16777216,
+        "sha256": "9202a1d81c95ebc90c206b1b32f0f9602a647461e94dbedad0a38bb709d2618c"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.025",
+        "bytes": 16777216,
+        "sha256": "71a6766b58e7371527a67ff42e099c30f24c896774426af916118a3b0102796c"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.026",
+        "bytes": 16777216,
+        "sha256": "64aeb3dd6e8ee535f9e3500a70bcbb5f755b907621648ece6d65410ace949815"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.027",
+        "bytes": 16777216,
+        "sha256": "9ec3c403a514cc22207dafa078261b80c4c676c70dcde536f4b0b4545ef57e72"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.028",
+        "bytes": 16777216,
+        "sha256": "bfb530a325a82a475fb10f15f0a48c869b8f2ab609a0efe9a6f09d94b3bf4b87"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.029",
+        "bytes": 16777216,
+        "sha256": "032ae9b987c8d9c0951c731bdd107a8016b6ebd13625fa881f4694fbbdf9d304"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.030",
+        "bytes": 16777216,
+        "sha256": "295c9ca2bf57aa3cbfe7304770fd20e76d4b04290e1b765d8666c21d3a876b24"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.031",
+        "bytes": 16777216,
+        "sha256": "ccd32870c620bd9d394802bc47a45ef4cdeed544553bf2b7d8067becd1e2eacb"
+      },
+      {
+        "name": "Arc65_SH040_0001-0080.zip.032",
+        "bytes": 6488516,
+        "sha256": "4ba2e16968f2a359f9e3b7f51f9751ef5141d2f8b4f76682da84c7f2f62d7523"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH040_0081-0160.zip",
+    "bytes": 527626361,
+    "sha256": "0c2c4b04265cd2c465ba61d5e0cd4883c1b8f8717f9dbcc3f4796b5650949264",
+    "parts": [
+      {
+        "name": "Arc65_SH040_0081-0160.zip.001",
+        "bytes": 16777216,
+        "sha256": "b177ea282f3f9fdf968d50def0b0c8f2957215704215237e45158e1404b17f54"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.002",
+        "bytes": 16777216,
+        "sha256": "d9a7cd5736c1cd8b5748927890f6ca4842a702c2adc43934ce6d53c5bc923a2a"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.003",
+        "bytes": 16777216,
+        "sha256": "921da8ccad805c4e6b06e4dc36aee537ba8e271ca8bd7e22efcf6d49d0f037b7"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.004",
+        "bytes": 16777216,
+        "sha256": "22b0139ba9dd05712df7b2b6da6e88890dfbf32f3920c518995b5a30f18c4b9b"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.005",
+        "bytes": 16777216,
+        "sha256": "a5671604e2d0173aaee667bf0b9aa81f10f480463abb674e91660f81cf572209"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.006",
+        "bytes": 16777216,
+        "sha256": "96b9797e2c66479ff3ca86e3fe9d909d03291be355fed8d6b63689678afa2c3d"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.007",
+        "bytes": 16777216,
+        "sha256": "a49ec18fffb6d8f76fd1584e5ec719ec4767f1f14268b6159e3a80b4bc58da04"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.008",
+        "bytes": 16777216,
+        "sha256": "efef1ea9ab70c81cbab549c0a0ac944d6874433e62843384c94143a53cd3d55b"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.009",
+        "bytes": 16777216,
+        "sha256": "a1a9832b63351e9e402043ab6950532653549901754a6cc29ccef8435c9c18b7"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.010",
+        "bytes": 16777216,
+        "sha256": "95a68686ca70961076f82734f473a2b976c029367d0bfe621d9ed41b260bbefd"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.011",
+        "bytes": 16777216,
+        "sha256": "1b7a10e64cff5148d4692a2dcad183601e1c4f30a6b8996618abaa48aa219cef"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.012",
+        "bytes": 16777216,
+        "sha256": "626c5cc351691e7df7742e1d1eef10c43eafdb04270c1de7962343207390853e"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.013",
+        "bytes": 16777216,
+        "sha256": "ac4088393912dada9b21a37be46761288aeede105530e198c4ca6119683e7fc5"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.014",
+        "bytes": 16777216,
+        "sha256": "534c46068f8e7301fd1ce05abc2a6b4eb10083fa72d602409918126d65c7e99d"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.015",
+        "bytes": 16777216,
+        "sha256": "3f2842ee58ebe33978fc075b81de2c2fa5710a9cbf2ca69eb443a700e8ab72f4"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.016",
+        "bytes": 16777216,
+        "sha256": "4485288521a4bfdf1939a60c84a31e916d5b672951cfe6755c3e270b657fa6d4"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.017",
+        "bytes": 16777216,
+        "sha256": "6b2c7301fb7eed025ec10d6523e929c6e9b676b5c635e01c61a6da45496ccadd"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.018",
+        "bytes": 16777216,
+        "sha256": "2ec7771dbb8403c5f3ed0b131962596aaeebac7c0bd7af26e2400e3e8ffc18c8"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.019",
+        "bytes": 16777216,
+        "sha256": "fc7959222b3c9e5edab8c1e69f8675646d8ea50539d6e2f1d236b9afd08b07e2"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.020",
+        "bytes": 16777216,
+        "sha256": "f2b858b477f9b1d36d07cea98d6ff20fe146001565d67714b9b6e79e4c123202"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.021",
+        "bytes": 16777216,
+        "sha256": "4355b44bed7d9d9ff741eebcbd7111a6d0b11fc13e35394e45c82d51f34454a5"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.022",
+        "bytes": 16777216,
+        "sha256": "5018f793a7d8d826956ccf2645a9888511f922823a82eba69cd0175bfcf10138"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.023",
+        "bytes": 16777216,
+        "sha256": "b34cbc478c5ee825d95fd86077adf5a023d91b18bdc1428f2b27fee7f0fec05f"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.024",
+        "bytes": 16777216,
+        "sha256": "064c3be373677c24d1ae86fefad8df914f14ac9808b733220d4ab98c1102a9b7"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.025",
+        "bytes": 16777216,
+        "sha256": "a3509d26085865dcf4f0da64a74eff91da3d2cd64564eed47ffe604db3670e2e"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.026",
+        "bytes": 16777216,
+        "sha256": "7354fee2b2e0e28c211d7b44214a4cba3cf456987a95dee99f9630d42c5203a7"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.027",
+        "bytes": 16777216,
+        "sha256": "c30e7792fde5d5c4ee20ab853bc5bf2acd641396d365c9adae9ec0027c293f6d"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.028",
+        "bytes": 16777216,
+        "sha256": "bb9da1797d45de75433e25b2eeb7303d6ace075da3431cfd1f92214383118457"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.029",
+        "bytes": 16777216,
+        "sha256": "cde0dbb71da0b9c007e429405bce309106e59bb13aec785403b8d7255a2103e8"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.030",
+        "bytes": 16777216,
+        "sha256": "a044394e6bec001ba4554d202bf83944b2c910b18fe63ed4224c5605c7270954"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.031",
+        "bytes": 16777216,
+        "sha256": "4c7509ac5f9c26eb69fccaaaf98a696d388633c08ad30ad540285ebc0ceb3391"
+      },
+      {
+        "name": "Arc65_SH040_0081-0160.zip.032",
+        "bytes": 7532665,
+        "sha256": "ffc5c9b81e57ce98173b962fc74927a9d0321e2f0a3e90c6bf4260221d354c2c"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH040_0161-0240.zip",
+    "bytes": 461202049,
+    "sha256": "bd5ca3dcae09e90fa0041cb01f759acf3b56d35f5c4be63c9946d37d85e61c39",
+    "parts": [
+      {
+        "name": "Arc65_SH040_0161-0240.zip.001",
+        "bytes": 16777216,
+        "sha256": "1e8bf87190027e6fa0ea67fee89b7a72f11a9502b468c66afe2c03a7bc70d441"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.002",
+        "bytes": 16777216,
+        "sha256": "b5d0966ac174359ae7952c547325209f8ed55f8eee7b7ab674640e1c570b5d3d"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.003",
+        "bytes": 16777216,
+        "sha256": "eda80a30cc63f3092d0f4d616e02d8d080cb49c05095ac7da934b72ded997d15"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.004",
+        "bytes": 16777216,
+        "sha256": "50cea7cd44991290e16498360ed44bd0618f416e3b6651c6f481b850788fcf14"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.005",
+        "bytes": 16777216,
+        "sha256": "b247c342514d34d99d2782ff99d3c7ce718fb54d5460f7bac02d6c73ea3455c8"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.006",
+        "bytes": 16777216,
+        "sha256": "1951df760a16a04fce39937566e7166438891ee8e11dde2babddf08a15867e3c"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.007",
+        "bytes": 16777216,
+        "sha256": "3e7ae129b3c4d488337115a875732703f463f826feebaffc50c8b4ddbaab8e08"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.008",
+        "bytes": 16777216,
+        "sha256": "2baf818a3be075dbdba4eb433ba351d4131e7aabe1e7a95eed76d50dc2a1b296"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.009",
+        "bytes": 16777216,
+        "sha256": "4203f4f393de51e4fbc7b333fb22dc4cd48d0e32f39e5ef1ab0008aeab731c1c"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.010",
+        "bytes": 16777216,
+        "sha256": "9f00c6f7f3b179b56520c5be8f2fc632e887ca05b1cbd8968491f766c545e37a"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.011",
+        "bytes": 16777216,
+        "sha256": "8edb8d561aad34d7b44ec9d4eb8009f88a42439fcaed65428d37ea992cb47cb6"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.012",
+        "bytes": 16777216,
+        "sha256": "87329fb0483981cbdb24eb506bdd774f2880a72eca3e120cbfc10e796c808309"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.013",
+        "bytes": 16777216,
+        "sha256": "fadd7a0dbf2cc09762706362fea7b84c7b9c90b60693fa490410a51e5747762d"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.014",
+        "bytes": 16777216,
+        "sha256": "743eab992cf2310daa2bae91472973588a7f86dbd72ad0f794a7366778c3db3a"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.015",
+        "bytes": 16777216,
+        "sha256": "b74584c449b1a67cca67d43083c28e2eab7f99f629eca68d316e6bbe88135866"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.016",
+        "bytes": 16777216,
+        "sha256": "aa59a7dde3f3b825fc2912d297e42e7f31a8b49b67b265c35c38a998b2ca3dc5"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.017",
+        "bytes": 16777216,
+        "sha256": "8d164217039e45d1b12402c1b3955829827a700fbb1bd2240c6fe5e9db0f1fd4"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.018",
+        "bytes": 16777216,
+        "sha256": "cc620e971f0db3c8a1aea2711cc32fa2691af5306d5bb473d8964116e89e96aa"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.019",
+        "bytes": 16777216,
+        "sha256": "f98c175533b6de5e23cc30676e8ade345cd174ab35b8eb97baf946f464a6a270"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.020",
+        "bytes": 16777216,
+        "sha256": "78e590130828641800af0f6794b0727132d18c69474eaeae44629fdfeb132f98"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.021",
+        "bytes": 16777216,
+        "sha256": "dc62c98ba0916c5351ade17e155f950cb03efa86be7b7de4a14b073268af3b8b"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.022",
+        "bytes": 16777216,
+        "sha256": "15150e9b6a8eb407e101724873f7154982718dfbbdf1ab58670e928ab036154e"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.023",
+        "bytes": 16777216,
+        "sha256": "3db8a16e48e6251032d9449c1d49f215753e2c7daf22aa71681225b9a317b532"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.024",
+        "bytes": 16777216,
+        "sha256": "3adcfe5fe010c962161fa4702a9521a3b7f75baf590f350d9a9405f32a39bccc"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.025",
+        "bytes": 16777216,
+        "sha256": "aad3bede6e25b1afcd902f060dd13af39da3831f60977372f1186fe931e09a50"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.026",
+        "bytes": 16777216,
+        "sha256": "7e872ec126ad1475528b884c6942f1e7515f92a57c8ee4fa16025dbb36fa7870"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.027",
+        "bytes": 16777216,
+        "sha256": "95a53eaaccff87c6b8fd4d15f7f23983884e1dff7e4d1de985a8567f10e22b4a"
+      },
+      {
+        "name": "Arc65_SH040_0161-0240.zip.028",
+        "bytes": 8217217,
+        "sha256": "8a305176fc62f7731d2be59f1feedec32ba412d288964826453cc01af1e2ae84"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH050_0001-0080.zip",
+    "bytes": 411144202,
+    "sha256": "afb91f16388d4e9fb0a096c6bcac7dfb45b58be3b40ae7da4abad8c31e56ae3a",
+    "parts": [
+      {
+        "name": "Arc65_SH050_0001-0080.zip.001",
+        "bytes": 16777216,
+        "sha256": "85e7fc795ba54915dcd03809a8077050ee5383b23250aece42865d6c81d61d67"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.002",
+        "bytes": 16777216,
+        "sha256": "15c4769e0243b4909301f6669ff6326caee8478828a656896f547dfc49b635ea"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.003",
+        "bytes": 16777216,
+        "sha256": "104b566160dec5fdf0416b9ca2e7811bdf7a3f0e974702b834e91bb0299a75a0"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.004",
+        "bytes": 16777216,
+        "sha256": "62f50c6ba31300642233c57f213f1538d8c6e0137922be9732ad4994752cfd6d"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.005",
+        "bytes": 16777216,
+        "sha256": "f5509220f1f91ffb76596ac7feec4c7f2e3101c26e1505deaa7a5bf19731c1f3"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.006",
+        "bytes": 16777216,
+        "sha256": "96592e3ea6416fb602fc91b5d7d505a074bb4c738f0c912a29c60f02e308ece4"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.007",
+        "bytes": 16777216,
+        "sha256": "02e331e818f67dea5581d07f088ca40497da864b30115d6edb94a12c69544cb3"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.008",
+        "bytes": 16777216,
+        "sha256": "b161e5551efc0f86e3ba0ba4620c352e6b609ef1b2f00ca713c91fdb7875b570"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.009",
+        "bytes": 16777216,
+        "sha256": "349f68f6486ab346afdefdcf56e503b8618ba074daf3add6a7d869239598bec8"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.010",
+        "bytes": 16777216,
+        "sha256": "f1325951b0a64049b8a36270891fa69a58f9381f409060beffd2a5fff626c6ea"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.011",
+        "bytes": 16777216,
+        "sha256": "6707b251d83290318f90930c5f1b28f61a006b87d6de8a2d8510bd3715db0f8d"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.012",
+        "bytes": 16777216,
+        "sha256": "d1508f31e26848bce50b41482e777d9c4e4a04b8188ec9f79569db55841cf45b"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.013",
+        "bytes": 16777216,
+        "sha256": "438939d1437b0ab679a4a18844de4e5f331333e3668e00442488c454b6416578"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.014",
+        "bytes": 16777216,
+        "sha256": "b8195114a99ca0adbcbf23c145f53c2ec0f9908055dcf4f36907cb7787216e50"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.015",
+        "bytes": 16777216,
+        "sha256": "aa9fa093bd463159d327d0a9f0c4734c7cbb36d4ad34579be41640db93bfc326"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.016",
+        "bytes": 16777216,
+        "sha256": "25d5c47825d8f7ec019492e1589e3fb4756ce7c15c837774763e68ddd830b5fc"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.017",
+        "bytes": 16777216,
+        "sha256": "8755079f25baf73a18d5b82b4d4323fd6d2b901cc8f7a27d2ca39c3c90a9b9e6"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.018",
+        "bytes": 16777216,
+        "sha256": "e54eeea0e1252bbf1b90c4f94b35b6454e7a5b5e78df2ef0c56cc8a665e8bb94"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.019",
+        "bytes": 16777216,
+        "sha256": "494d301159fe9b047405f3c8e19aa43372ebe6ed64bb214a2864f48c3db9c05b"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.020",
+        "bytes": 16777216,
+        "sha256": "ba8dacad8b6b0d7cecd15c8c3b1ac7ac76a8bb378a9c7d3c9cd9a0c9434318f1"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.021",
+        "bytes": 16777216,
+        "sha256": "676db83019d1e6c76c931d40239dd1d598087ea3783814b006ea10a52b11c2a9"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.022",
+        "bytes": 16777216,
+        "sha256": "e9036a11ee6b7525e949e388e7596e3e824bf9c53f78e1fce5acfb108d709f0d"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.023",
+        "bytes": 16777216,
+        "sha256": "bd7593fad6e0bb2ebf27e3cc1785b37f44bbaf0f30d7803a43ccff3cee699180"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.024",
+        "bytes": 16777216,
+        "sha256": "2afa26ac864b074a5a2002246873f8dc0ecd203f90d5c6e98ba094eecadd4c3d"
+      },
+      {
+        "name": "Arc65_SH050_0001-0080.zip.025",
+        "bytes": 8491018,
+        "sha256": "169fac4a0cc4d9893444996b79b0992c40d893e06c353ea48d35c2e2ab4e0aa6"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH050_0081-0160.zip",
+    "bytes": 504646257,
+    "sha256": "8d08c269bab2a904aa1083cdac578a43e58ef14f75c1f95e754ff272734193c4",
+    "parts": [
+      {
+        "name": "Arc65_SH050_0081-0160.zip.001",
+        "bytes": 16777216,
+        "sha256": "3a3bd47b8672dc378a55d4925fdb83432b19796deeb05684bbb2796c7b203472"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.002",
+        "bytes": 16777216,
+        "sha256": "b2f61966b1fa8b18bd0b46b5133010d48c5a826e179388c9f87e0d158fb41200"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.003",
+        "bytes": 16777216,
+        "sha256": "859edcc7b21f748daf51f1335c4b6e53557fba92522a649298422366c89135e8"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.004",
+        "bytes": 16777216,
+        "sha256": "d714087763aff949cef4b4ee15ede72e92e6889999275166d136e95175055538"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.005",
+        "bytes": 16777216,
+        "sha256": "81a68e5163b39f3708f6cef9192245dea3026906260d5803475738ef6ec66826"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.006",
+        "bytes": 16777216,
+        "sha256": "446d8901d337ea982323e4b89c5ad6cdc8b73b30217ad60c18a00737dec3da3e"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.007",
+        "bytes": 16777216,
+        "sha256": "b1d860d8dbe6c12f5568d61b7479b5fb97d300a01a2b36ca6d77e8ff8f2ae60e"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.008",
+        "bytes": 16777216,
+        "sha256": "44681744b3372f19d0ae8dfb17cb2aaccf932d5c11c678c0833f419cacf5340f"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.009",
+        "bytes": 16777216,
+        "sha256": "fe20ec28a5ff6076e597106ab1fa7d515ca0d9a5947e8eb32dde41b9946e5a65"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.010",
+        "bytes": 16777216,
+        "sha256": "c3de17b1cfe9be8fe8851519dff330bbf9ec145e84d0721d51626997b2cb2eb3"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.011",
+        "bytes": 16777216,
+        "sha256": "072e4aaf2ab3c9a87eddc0f4de9c86c260445ec82e0140afd29afc1659be14d0"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.012",
+        "bytes": 16777216,
+        "sha256": "fd070b09d293101ad25dfcd58eee9c44c3f5ac2e6a303bcb4ca306bec29c3544"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.013",
+        "bytes": 16777216,
+        "sha256": "826393926826d9c642496d6d0bf940f898627419fac89843f045fcbb90d93eca"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.014",
+        "bytes": 16777216,
+        "sha256": "295011c9129ae46ae77f5916f572e816a866a095512ca144d15dc205089ed9c4"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.015",
+        "bytes": 16777216,
+        "sha256": "7deda77d150dcd76180d3099b74a4a712ee58c52e046e680f55a673f74070a47"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.016",
+        "bytes": 16777216,
+        "sha256": "62799d57949dd023a4ba660d8d1b29e8061e034fb89345b65f36149f0fae250d"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.017",
+        "bytes": 16777216,
+        "sha256": "fec1b33907a3370d5a3798e0f0f6890361f483f132f6195a5ca5f78a271c7487"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.018",
+        "bytes": 16777216,
+        "sha256": "cb33ce62651ba613e62afaf47f4ce9003a5831bc3ce7c8df4d5ea5a0aca6da32"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.019",
+        "bytes": 16777216,
+        "sha256": "408291910835f4d4ed5c48bcbaf443010b9e2d3f2e6f9f2b0bb3fae9b1816ec7"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.020",
+        "bytes": 16777216,
+        "sha256": "dba61af8071e1076baefee62b736a5b72d526ee4f43ee98d10df8077f605bb4b"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.021",
+        "bytes": 16777216,
+        "sha256": "8da6180587566248314a30f7d1e98dbfdca434f49ec1a1d87aabeaca20cfe431"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.022",
+        "bytes": 16777216,
+        "sha256": "e1bb3e7babee706fd9e04fe0784c3a7388ad1181d7eccb72d83bc270ec52b5ea"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.023",
+        "bytes": 16777216,
+        "sha256": "5972382007edf9429ca9679dd2ad31dbf4a562af266658fd6af647ad9e1bab57"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.024",
+        "bytes": 16777216,
+        "sha256": "d51267534cd089c156944e9ff302fff2a0e31306879e2ef37dc3a52fd501d50a"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.025",
+        "bytes": 16777216,
+        "sha256": "409ea1f450dbf7cc1f09235e4e1865e68debbe9ce57e7380184c6169d369f76e"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.026",
+        "bytes": 16777216,
+        "sha256": "05249fdfb28088cf330174678e2288d0e103ee42d8d7aeeaba233c85c91db37c"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.027",
+        "bytes": 16777216,
+        "sha256": "0385074a9dd3039f8e3e9a6008369ebbc54653a93b84c6392e5b344ae42ce7d7"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.028",
+        "bytes": 16777216,
+        "sha256": "75b1089c4c2e1cad299076eefa6084c7b9f96eeb5a944e21caf3c69ac3d696cb"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.029",
+        "bytes": 16777216,
+        "sha256": "00cdd6b48ce94d9c1a6657b8f3cbda580ca30360645f2748ac7256b72388a232"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.030",
+        "bytes": 16777216,
+        "sha256": "c720d0e7cd99784c87908e64aeaccbb2458bafb75c2fc413fb541ceb625144ce"
+      },
+      {
+        "name": "Arc65_SH050_0081-0160.zip.031",
+        "bytes": 1329777,
+        "sha256": "e0486690b6520baf0c753861024c1ecc6efe8f7a5ea449343b309d4d9599a845"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH050_0161-0240.zip",
+    "bytes": 509471480,
+    "sha256": "6006f5c7b6a341505f0a31442a4cbf011fc65d7054de391718e7c564094cba9c",
+    "parts": [
+      {
+        "name": "Arc65_SH050_0161-0240.zip.001",
+        "bytes": 16777216,
+        "sha256": "9215351bc7d19678ce5c0154f99b11d16502fe707348ebcbf978aef783a937be"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.002",
+        "bytes": 16777216,
+        "sha256": "e2acd8a07dead3473a69b4cf47ab43e83491ce955043f8ce5305e132168890b5"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.003",
+        "bytes": 16777216,
+        "sha256": "f83b7afbbc570023352a2b2d187eb4f86024867cb6fca26a33dfd4ed993cced3"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.004",
+        "bytes": 16777216,
+        "sha256": "9e66b1c75439ab33f29b5d3f7080e1672f40ba575d59743fb62df995031d06ee"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.005",
+        "bytes": 16777216,
+        "sha256": "42881459bf44b5a1041d64b2a288aaf57333a3a62c57ab751c5cfb807a731d02"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.006",
+        "bytes": 16777216,
+        "sha256": "11f084aac4b3682e0cb6d8699a6366871577dd5b33ee42dacf7c65ab199cbab0"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.007",
+        "bytes": 16777216,
+        "sha256": "a3d47e58b0f711530e74324e08c9c9731c7c2fe1d5d3037df178f48067944a58"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.008",
+        "bytes": 16777216,
+        "sha256": "04bad0ba4d107843559f93857ee68f8c07946165c710b911f64cc46f6fc7c233"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.009",
+        "bytes": 16777216,
+        "sha256": "4f3cbebb2fa2a8aadb75c2a2186fe3963ba3f9071947361d4701ddc9bcd668ba"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.010",
+        "bytes": 16777216,
+        "sha256": "7931a4de9b974f9c59ff3ff5850b231df5152d8378f31d7a83edfd3836514fa8"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.011",
+        "bytes": 16777216,
+        "sha256": "bc50a1c81cea0271381930d7d318d673ed5c62a5a623faadf42af9e8d0927d68"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.012",
+        "bytes": 16777216,
+        "sha256": "89d1b0597a3db262d502b1ff08ebfc73ebd4a8317aa6dde7a703eaf8c097f806"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.013",
+        "bytes": 16777216,
+        "sha256": "0c115014be17dca8d4d7166e0560ee451e7e16506ea7f156b3a2208ee437f1b0"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.014",
+        "bytes": 16777216,
+        "sha256": "84d3ccb6a7a4a5fdb73c280ac5d2ec0c5c90b3e3088fe6915ddb509b8a22e1e6"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.015",
+        "bytes": 16777216,
+        "sha256": "687417e295981d71fa76a803501457b2abd43516aceff1208331e4191006e766"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.016",
+        "bytes": 16777216,
+        "sha256": "6d00cee57aab1f7cca8d605210a37caff436511528a42add59e025f6a4edd497"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.017",
+        "bytes": 16777216,
+        "sha256": "f4e53769070e68f641fbca0c00dbecca3b534712de4fb0b7b16679242835d5c9"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.018",
+        "bytes": 16777216,
+        "sha256": "ba0dc7e9b899bfdbafdd0c7bd46e3726b2a7c9910f8c47c62d357b0cb2c39f86"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.019",
+        "bytes": 16777216,
+        "sha256": "89624f7a5efccb0d6107f409fd99e9e608e903774cb034698d8321b7cb208e66"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.020",
+        "bytes": 16777216,
+        "sha256": "a6cee3224b3a410ada7ba02264b22f8338fe515451441df1160eae773ee6fa58"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.021",
+        "bytes": 16777216,
+        "sha256": "6414d773930db2f515dac87e652644398fac2957a1ff83e9b981f783068df849"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.022",
+        "bytes": 16777216,
+        "sha256": "7daa0ed1fd800f44cba99968a1c23eb03d56b07a091dbe09771e301115d3e69e"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.023",
+        "bytes": 16777216,
+        "sha256": "476397a2968809622e1f58ebdbb35a88ce43121e8fa1812df6aeeb7f18f33ec0"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.024",
+        "bytes": 16777216,
+        "sha256": "347805748f823b50dd571d16a90dc3ca456de6230053bacac12cd65fce2e7158"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.025",
+        "bytes": 16777216,
+        "sha256": "93774dc82413b7fe94b7686ada3bdd193ab80e4bb6caee1326d23f23a42c144b"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.026",
+        "bytes": 16777216,
+        "sha256": "1ddbc0da34d98656e7564d1d7bc39a59fc250421b114ac0f28090b4e49c8e7c7"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.027",
+        "bytes": 16777216,
+        "sha256": "275e4e2ac193f75beafcceb1ee2d78c3e4f9c53979d1d2db7f4dc1d390bf9d02"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.028",
+        "bytes": 16777216,
+        "sha256": "e02a88365d3463c0ba211708f3fe844ffa0aadefec0c0dc9fc2a4d2b5caceff0"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.029",
+        "bytes": 16777216,
+        "sha256": "ecbdb7f83af41873f5d1e51d09d1181ac0854b4dbe867d2de723c2c0e95243e6"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.030",
+        "bytes": 16777216,
+        "sha256": "012c7eab9933cde6b50f3097f5e97db05265842dd0641bbc10428c6784988361"
+      },
+      {
+        "name": "Arc65_SH050_0161-0240.zip.031",
+        "bytes": 6155000,
+        "sha256": "43f6e25e19e819e65a8d6c28ac03b7b4c5a62b964e5021a1413ca45acf9a8f24"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH060_0001-0080.zip",
+    "bytes": 499257589,
+    "sha256": "bdc5e73850d6c11463257dcb8535e62bbb344c496be2da309c26d87aeec0c5af",
+    "parts": [
+      {
+        "name": "Arc65_SH060_0001-0080.zip.001",
+        "bytes": 16777216,
+        "sha256": "5cbe41b82b517b4843cb69636e53669281ba69d4c220c6017d17065a1f317987"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.002",
+        "bytes": 16777216,
+        "sha256": "fe5187b8e0f7f93372506cca7d85841f8330f6a62a9249338f949a502f55a90d"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.003",
+        "bytes": 16777216,
+        "sha256": "6c7dfb9603508162326b636d83a9b3d7e40ab25384a042020cec613e915eac00"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.004",
+        "bytes": 16777216,
+        "sha256": "47883214d2f78cd9e24d61077b482e07212c1e6a8ddeea844d3bff840b1838a7"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.005",
+        "bytes": 16777216,
+        "sha256": "df928c2af9315d995dca0230b9df39954db9827bccf0c1c9e945d733a5356113"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.006",
+        "bytes": 16777216,
+        "sha256": "76441df768f0374b414d56ae88cd2543d4acbfc369a1a9e28f5d68865027f62d"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.007",
+        "bytes": 16777216,
+        "sha256": "0a10b2ed192ab84b5f931019be6376e0ea11fbaa494151488ebde02242498648"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.008",
+        "bytes": 16777216,
+        "sha256": "900b151be7fb5511ba18b9b66300b8adfdc3aefc71211d2450cb5d99d9cbede9"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.009",
+        "bytes": 16777216,
+        "sha256": "0e8eb54b4d948ee3bee682879eb16022c032864dc563ec4dfe82618e90780e1f"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.010",
+        "bytes": 16777216,
+        "sha256": "2d8cc713212cc0c727c8fca0588aed649690e7bafb3f1ac4295e650c4f93f636"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.011",
+        "bytes": 16777216,
+        "sha256": "af70ff994e51a3cdcd114f0c275b3ad92f3a4aaa940b89de2d7bf117c5c3cb2e"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.012",
+        "bytes": 16777216,
+        "sha256": "ccf851b24bd7322b4dfa7cf7e493a6c83478ffbe6ecbfc029be363f9a575ba68"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.013",
+        "bytes": 16777216,
+        "sha256": "1d801196013dc6d6cc080c0c2bc40e94f5648615bc1ce8f0b771995fa0d13b8f"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.014",
+        "bytes": 16777216,
+        "sha256": "74bd536920cfc01edaab4449aaf62dc5a6b85b38d198adccfa72888d336c9cfd"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.015",
+        "bytes": 16777216,
+        "sha256": "f14e58985c8ad44c7db2af645fcbf5d74bc45ca79e4ad7d84b554d33cf32c50b"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.016",
+        "bytes": 16777216,
+        "sha256": "14e866a9f8b5e7fff002914c562a0a901f423d1237e5fe2b28053f26a9c00f44"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.017",
+        "bytes": 16777216,
+        "sha256": "5399c0576be3390263316252cd003e7dc29e36007e5a337816fe0321d5eb5306"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.018",
+        "bytes": 16777216,
+        "sha256": "982efaff7e906720c426188a33c820bf34fcbc9390eb933a1f3b167737ec8d7c"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.019",
+        "bytes": 16777216,
+        "sha256": "1d0606435a9f8b98b352831e6adce8039f75d7adf0246579cbe2b027df31902e"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.020",
+        "bytes": 16777216,
+        "sha256": "d42040f5c32e6f34e86d56dc232b7165ccc7d5ff0bbb289ab5900697aeab453f"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.021",
+        "bytes": 16777216,
+        "sha256": "987c04bed6659074990d0e44ae6046a0384fe6692a462943e7a7e68e0102af28"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.022",
+        "bytes": 16777216,
+        "sha256": "52ca25fa61396ef86c0bb66c86cd172039f7f4451253b05b7ad31063cae7d087"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.023",
+        "bytes": 16777216,
+        "sha256": "30bba34bdec6a0e23b1ab877185ee01b0b1ff9b98fec3970c45e35b3b8bff00a"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.024",
+        "bytes": 16777216,
+        "sha256": "1b8b48632dbce6fea0d35ae05405cdfc12e6d4afa7e56b8b977b92327e8e7661"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.025",
+        "bytes": 16777216,
+        "sha256": "9b3cbf05c5270fe9ff29b745cb08052501ef5ecbf0062e14b1752a3309f78864"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.026",
+        "bytes": 16777216,
+        "sha256": "2d47d26eebc2eda7b6991c314cf384aaae48a13109b9162e28c8725bdeaf64c2"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.027",
+        "bytes": 16777216,
+        "sha256": "92201f609bf9a05c2fe0fbd171e5ac1241e6838845b698be329302e192663788"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.028",
+        "bytes": 16777216,
+        "sha256": "4ee509fa9d18501076535754f3360b4340208e720c79f96a52c3dd80bf167365"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.029",
+        "bytes": 16777216,
+        "sha256": "a5bf13a0312154487f2b9576e8b935efc6639550513502e8342e438ef6d50809"
+      },
+      {
+        "name": "Arc65_SH060_0001-0080.zip.030",
+        "bytes": 12718325,
+        "sha256": "c6cda8a10efc7e5da4804e08566eecd8afa1f50a3c34f71c714eb7f238399a2f"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH060_0081-0160.zip",
+    "bytes": 502687424,
+    "sha256": "247781a876e67f247a249ee339b1d57ddc55ee0a4ae52d1a867eca8c6d1eb257",
+    "parts": [
+      {
+        "name": "Arc65_SH060_0081-0160.zip.001",
+        "bytes": 16777216,
+        "sha256": "d2adcb868998a60f14bece801900c229350bf9a7d88f41394166c9d4941acb3d"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.002",
+        "bytes": 16777216,
+        "sha256": "cd7fd7b471823151a0d120851a56d7bb94586c9bc365b845a99bec85e91796c4"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.003",
+        "bytes": 16777216,
+        "sha256": "eb25b59e3d9fb78ad6a85e4c15d2eb8a29b94ab281fa4bb209a8803a7f1ab478"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.004",
+        "bytes": 16777216,
+        "sha256": "b0b5127ba7d6b2768befb13dc9c1e4bdb81788f79176f5823088edbfe6d39291"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.005",
+        "bytes": 16777216,
+        "sha256": "9de714190f1f9fd326d72702f0370d7d550dde581f7a7db3ae3ebe8e916fde72"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.006",
+        "bytes": 16777216,
+        "sha256": "38f2529d961183ae82744df6a7db0316a06008f48a4f2d944660a6cf5dcf7c7f"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.007",
+        "bytes": 16777216,
+        "sha256": "c5adfae650614d47697fdabe79aba4cb5189b9fe0097e4dd6ca61fd6ca4c7336"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.008",
+        "bytes": 16777216,
+        "sha256": "db0e3f3bac0bbe258a38b7a576b586a9e47d05fdb156237a1dc15cd8a2bc0ab6"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.009",
+        "bytes": 16777216,
+        "sha256": "c84d001a973160725292c2231ac746be2e3c153ee02177227b1a5221dca3dca0"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.010",
+        "bytes": 16777216,
+        "sha256": "a02c9abd7d2000b9bae2a93435beb515d7f91b9f7e7dbaca8978f963d0def15d"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.011",
+        "bytes": 16777216,
+        "sha256": "5ef85e9144edb7e09caf3a573a2df9e08246ece5ef5a1173cc6112d67f77bfa7"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.012",
+        "bytes": 16777216,
+        "sha256": "ac7d24f1896792e85661d4dcdb32e04b21d9cb6f0a4c281ab7bcfac85c918ed4"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.013",
+        "bytes": 16777216,
+        "sha256": "f44026f4b4022f3b7101d158a1db8bb460f29b6a94296375ac7260d7a7210c70"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.014",
+        "bytes": 16777216,
+        "sha256": "f5fccfbb153812d1673354fe90ffeffa7dc39cc5cadc093f0079da7e2036206a"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.015",
+        "bytes": 16777216,
+        "sha256": "94e5533c28357e566edc1de69de905db73ea63ab65ad2763933c32d8b3f893f1"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.016",
+        "bytes": 16777216,
+        "sha256": "f1576e09344b1a852d1086e6045275d117bbd640c9eb191fc720132e91d2024c"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.017",
+        "bytes": 16777216,
+        "sha256": "fa15a8b6364461ed8d92b58fd755b263b1932dced03ea4a63d8dd17a03864ecb"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.018",
+        "bytes": 16777216,
+        "sha256": "eed12658b42edf5abffaef9c1a9ef872d0b14c1852beb62de6d921aebf706010"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.019",
+        "bytes": 16777216,
+        "sha256": "612ff18ae4f1f7ab77e4af2097c43f889a197dcc37185b48aee735cb6e6e6d5d"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.020",
+        "bytes": 16777216,
+        "sha256": "2349d1a3a87819c7c23b68489a894d6ea1e95488f0bb21fc383f384c987b7889"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.021",
+        "bytes": 16777216,
+        "sha256": "3e1dfcced1f6e516b1a3c4bd9008f218ea9dcb1cf62a6eb8462e0ea7d43e3475"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.022",
+        "bytes": 16777216,
+        "sha256": "e02c47f1df00c95613736cec4000fce1a0b765899f906eda8adc00b69af62905"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.023",
+        "bytes": 16777216,
+        "sha256": "abb3a8e70516f99305185d1a3b53e4a88d5381c7800a0b5bd28a174bd193afaf"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.024",
+        "bytes": 16777216,
+        "sha256": "d99bf896b1614babb0fdce3091fce8c1ff070e6fae1e3afb10fe986220edaa88"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.025",
+        "bytes": 16777216,
+        "sha256": "c8746e059b2068b2dce2d5d75c7e6dc7046a9aaed18ac9633f3c1594bd2a01d4"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.026",
+        "bytes": 16777216,
+        "sha256": "74bc92b6b8109a2a886388aa0273188648ce86c692ea63088f65c9014b60b509"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.027",
+        "bytes": 16777216,
+        "sha256": "010d083b760f1fc63c95646a19c875373d689c2aa37e4a47095e2e401e7650b6"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.028",
+        "bytes": 16777216,
+        "sha256": "f6998cd1432bf6ad7c0f30ee052ac6aef9eb3933ced637a318ce64d29a60c0e6"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.029",
+        "bytes": 16777216,
+        "sha256": "7d37d7956ca522757b3d0282dc91feb1e5edc50936afa29ec703f4c8080ed901"
+      },
+      {
+        "name": "Arc65_SH060_0081-0160.zip.030",
+        "bytes": 16148160,
+        "sha256": "08c3163f87b6612b25385498b7fd871a4a011fb3d90e74ee4c814375c127832d"
+      }
+    ]
+  },
+  {
+    "name": "Arc65_SH060_0161-0240.zip",
+    "bytes": 508537140,
+    "sha256": "23e1e6f64dcb7b11a63dec1e9ca15fc4160201f13186cfe8584c9b14dcc02099",
+    "parts": [
+      {
+        "name": "Arc65_SH060_0161-0240.zip.001",
+        "bytes": 16777216,
+        "sha256": "b8680bd14b09ec245a70bd4157f81eefb7a707b095644e954d5b5ce7aea17105"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.002",
+        "bytes": 16777216,
+        "sha256": "6bad62a99f32f3263c4ce12fbccd72303c463792fcb1656433519346047e2433"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.003",
+        "bytes": 16777216,
+        "sha256": "e5551a998bfe0ca1eefa46706d9f9ab3ddc81737356856a4398da51ee03db87e"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.004",
+        "bytes": 16777216,
+        "sha256": "1c2669ad6fa4d6a00c351899da1a0e048c6b6123ae7cad6cc455b5535d70c2c5"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.005",
+        "bytes": 16777216,
+        "sha256": "3e96527397e095860ba45f091f587f580145a281d63bfafb5c72bb6605d2ef5c"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.006",
+        "bytes": 16777216,
+        "sha256": "63863dea66eaf46bd9165154f0ae401f8c4125175d5696d49c4437aa9616da3a"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.007",
+        "bytes": 16777216,
+        "sha256": "519f2e16ff2bb376e630304bb0dd87d1262021cf447b879925d544423aeec3d6"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.008",
+        "bytes": 16777216,
+        "sha256": "365564cd833966d70b2aedad07423260e02cffd3a6be29aed083b72bc78bb670"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.009",
+        "bytes": 16777216,
+        "sha256": "0f34479c55074debee4dd42ea6de5b692af402560ca1faffdee803c7340c8a7a"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.010",
+        "bytes": 16777216,
+        "sha256": "2301223cba04e83d78ca384f8328871d53ed2d3c38feebf0ef3a26f51ceb3f96"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.011",
+        "bytes": 16777216,
+        "sha256": "1f11494b96a9fe39ff9b05b51455ca41d70b18996839ddffd05d445a502ab36b"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.012",
+        "bytes": 16777216,
+        "sha256": "6d5740e56fbeece508b80aa44716545b0708354b498a8d24a89b667c6d4ba369"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.013",
+        "bytes": 16777216,
+        "sha256": "2f39337d7898e4573df832f820ec6c74b8d80d8dfcf5832df449d17fadfb06a6"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.014",
+        "bytes": 16777216,
+        "sha256": "5f36fccf7ae236499dc9910792aa7dce502c01f3835760ea7d81b832395397ff"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.015",
+        "bytes": 16777216,
+        "sha256": "a762cd834b7dd2f363df3fb366729152095157f901b1b69c7719d2655c407a00"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.016",
+        "bytes": 16777216,
+        "sha256": "e42ba0bcda2afd10d7e6d83abe24e512889914a4783ed29f5ac3b431ec4f5328"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.017",
+        "bytes": 16777216,
+        "sha256": "ea3af4575808a12bdc6f3ac3e2b41bf066dab6479a2b18bd63206210ab170a82"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.018",
+        "bytes": 16777216,
+        "sha256": "547b22f46e1c92fa1d4df2364d74b870c6c992c4144af18a95f30b24449781b6"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.019",
+        "bytes": 16777216,
+        "sha256": "4a265eb30666dafb45d873095b7fa5f67e6293198ce7d787b3f8ac5ccc34c9b3"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.020",
+        "bytes": 16777216,
+        "sha256": "35d5247481f325a57b8884f93fafd7f2b76036f2a4f236afed846f09a8ab0caf"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.021",
+        "bytes": 16777216,
+        "sha256": "48ef50e73581674143bf9ddf867e093876cb22d5f6d115e768b9f065c3ff0d35"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.022",
+        "bytes": 16777216,
+        "sha256": "2243775e43f24463bf690c611fc66739e361abf453bd658a397498f32b8fa758"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.023",
+        "bytes": 16777216,
+        "sha256": "47ffe5c42273ea076092ca8a642603ff212287b10a8a82f26ce3f446f571d84b"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.024",
+        "bytes": 16777216,
+        "sha256": "1e4f26e49cf406018029d2fd38dfdc226332856b13c19ababf379c164e238775"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.025",
+        "bytes": 16777216,
+        "sha256": "f5db4e6703fdfb7177b8dfe07f037cf9ab3b69db56309881a611e3a9e377375e"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.026",
+        "bytes": 16777216,
+        "sha256": "33d687c4e53b369a9b346746cdf7203ebf33eb4a1763af7c5c21b86d74ac1950"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.027",
+        "bytes": 16777216,
+        "sha256": "41c918a0945649e34806b504d64bab87cee93680dc200510c5d84fcd88d8cdef"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.028",
+        "bytes": 16777216,
+        "sha256": "69cff0b753252d595d59125d7c6b2b035f11f6e7bb5f1886b9771735db78cc49"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.029",
+        "bytes": 16777216,
+        "sha256": "e70d4d7dfb8299a01756a056c32cd82516de6f4d96c101f4cb92d8a5f2944523"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.030",
+        "bytes": 16777216,
+        "sha256": "89422584e0deb21ee0b5e0c1469b89ec2edf7e0b43512fa239e8d77240321733"
+      },
+      {
+        "name": "Arc65_SH060_0161-0240.zip.031",
+        "bytes": 5220660,
+        "sha256": "b0b0006052b25e652b6c68edfcaded04970289ddb1a01ba6a5c3fc2242ef43c0"
+      }
+    ]
+  }
+]

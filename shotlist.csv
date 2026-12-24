@@ -1,0 +1,7 @@
+﻿shot,title,start_frame,end_frame,local_in,local_out,seconds,project,sequence,preview,timecode_in,timecode_out_exclusive,cache,score,foley
+SH010,环绕与扫光,1,240,1,240,10,01_project/SH010.blend,04_render/SH010/,08_preview/SH010_review.mp4,00:00:00:00,00:00:10:00,embedded rigid body -35..240,06_audio/Arc65_score.wav,06_audio/Arc65_foley.wav
+SH020,外壳与铜色收边,241,480,1,240,10,01_project/SH020.blend,04_render/SH020/,08_preview/SH020_review.mp4,00:00:10:00,00:00:20:00,embedded rigid body -35..240,06_audio/Arc65_score.wav,06_audio/Arc65_foley.wav
+SH030,双 USB-C 接口,481,720,1,240,10,01_project/SH030.blend,04_render/SH030/,08_preview/SH030_review.mp4,00:00:20:00,00:00:30:00,embedded rigid body -35..240,06_audio/Arc65_score.wav,06_audio/Arc65_foley.wav
+SH040,插脚展开与收回,721,960,1,240,10,01_project/SH040.blend,04_render/SH040/,08_preview/SH040_review.mp4,00:00:30:00,00:00:40:00,embedded rigid body -35..240,06_audio/Arc65_score.wav,06_audio/Arc65_foley.wav
+SH050,铰链与插脚特写,961,1200,1,240,10,01_project/SH050.blend,04_render/SH050/,08_preview/SH050_review.mp4,00:00:40:00,00:00:50:00,embedded rigid body -35..240,06_audio/Arc65_score.wav,06_audio/Arc65_foley.wav
+SH060,产品定格,1201,1440,1,240,10,01_project/SH060.blend,04_render/SH060/,08_preview/SH060_review.mp4,00:00:50:00,00:01:00:00,embedded rigid body -35..240,06_audio/Arc65_score.wav,06_audio/Arc65_foley.wav
